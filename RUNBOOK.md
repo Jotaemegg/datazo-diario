@@ -1,7 +1,7 @@
 # Datazo Diario — cómo producir el video del día
 
 Cuenta: **Datazo Diario** (@datazo.diario_, nombre visible "Datos Curiosos") en Instagram y TikTok.
-Formato: video vertical 1080×1920, 22–30 s, voz de narrador documental, animaciones con Python,
+Formato: video vertical 1080×1920, 15–20 s (máximo 22), voz de narrador documental, animaciones con Python,
 memes de animales (Pixabay) y sonidos meme. El dueño (José Miguel) **revisa y aprueba** cada video
 antes de publicarlo: este proceso solo lo produce y se lo envía.
 
@@ -18,18 +18,21 @@ mkdir -p hoy
   No repetir nada de historial.md.
 - **Verificar el dato con WebSearch en al menos 2 fuentes confiables.** Si no se confirma, pasar al siguiente tema.
 
-## 3. Guion (70–85 palabras)
-Tono serio de investigador/documental, sin exagerar emoción. Estructura:
-1. **Gancho** (pregunta o afirmación que sorprenda): "¿Por qué nadie puede…?"
-2. **Explicación** simple en 2–3 frases cortas con pausas ("…").
-3. **Giro / dato fuerte** (experimento, número, consecuencia).
-4. **Cierre fijo:** "Un dato curioso… cada día."
-El texto en pantalla debe decir lo mismo que la voz (mismas palabras clave).
+## 3. Guion (40–50 palabras → 15–20 s)
+Las métricas de TikTok muestran que la mayoría deja de mirar en el **segundo 1** y solo ~10 % ve el video
+completo. Por eso: videos cortos y el dato fuerte al inicio. Tono serio de investigador. Estructura:
+1. **Gancho (primeras 6–8 palabras): la afirmación más sorprendente, dicha como hecho**, no como pregunta
+   genérica. Bien: "Tu cuerpo brilla en la oscuridad." Mal: "¿Sabías que…?" / "Hoy te cuento…".
+2. **Explicación** en 1–2 frases cortas.
+3. **Remate**: un número o consecuencia concreta (lo que hace que lo compartan).
+4. **Cierre corto:** "Un dato… cada día."
+El texto en pantalla debe decir lo mismo que la voz. La voz debe empezar en el segundo 0
+(recorta el silencio inicial: `ffmpeg -i voz.mp3 -af silenceremove=start_periods=1:start_threshold=-45dB voz.mp3`).
 
 ## 4. Voz (ElevenLabs)
 - `creative_generate_speech` con `model_id: eleven_v4`, `voice_id: yHD4CsKkghm19ToGLJEC` (Hernando),
   `generations_count: 1` (ahorra créditos). Empezar el prompt con:
-  `[serious investigative documentary narrator, measured pace, low and confident]`
+  `[serious investigative documentary narrator, brisk confident pace, low voice]`
 - Esperar ~25 s, luego `creative_get_generations` para obtener `full_res_url` y descargar:
   `curl -sS -o hoy/voz.mp3 "<full_res_url>"` (el CDN de ElevenLabs es accesible).
 - No reintentar la generación (cobra de nuevo).
