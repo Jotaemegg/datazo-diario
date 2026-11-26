@@ -1,0 +1,108 @@
+{
+ "n": 6,
+ "slug": "vacas",
+ "date": "2026-11-28",
+ "script": [
+  {
+   "say": "Las vacas tienen mejores amigas.",
+   "show": [
+    [
+     "Las vacas tienen",
+     "W"
+    ],
+    [
+     "MEJOR AMIGA",
+     "P",
+     "box"
+    ]
+   ],
+   "emoji": [
+    "🐄",
+    "💕"
+   ],
+   "masc": "feliz",
+   "meme": null,
+   "sfx": "aww",
+   "vol": 0.55
+  },
+  {
+   "say": "Un estudio midió su ritmo cardiaco: con su amiga al lado, se calman.",
+   "show": [
+    [
+     "Con su amiga al lado:",
+     "W"
+    ],
+    [
+     "MÁS CALMA",
+     "C",
+     "slam"
+    ]
+   ],
+   "emoji": [
+    "❤️",
+    "📉"
+   ],
+   "masc": "pensando",
+   "meme": null,
+   "sfx": "ding",
+   "vol": 0.55
+  },
+  {
+   "say": "Con una vaca desconocida, su estrés se dispara.",
+   "show": [
+    [
+     "Con una",
+     "W"
+    ],
+    [
+     "DESCONOCIDA",
+     "Y",
+     "box"
+    ],
+    [
+     "el estrés sube",
+     "W"
+    ]
+   ],
+   "emoji": [
+    "😰"
+   ],
+   "masc": null,
+   "meme": "desanimado_perro",
+   "sfx": "trombon_triste",
+   "vol": 0.5
+  },
+  {
+   "say": "Separarlas les afecta de verdad. Un dato… cada día.",
+   "show": [
+    [
+     "Un dato…",
+     "W"
+    ],
+    [
+     "CADA DÍA",
+     "Y",
+     "slam"
+    ]
+   ],
+   "emoji": [
+    "🧠"
+   ],
+   "masc": "risa",
+   "meme": null,
+   "sfx": "yippee",
+   "vol": 0.45
+  }
+ ],
+ "caption": "Las vacas tienen mejores amigas 🐄💕 Un estudio de la Universidad de Northampton midió su ritmo cardiaco: junto a su amiga se calman, y con una vaca desconocida se estresan. ¿Lo sabías? 👇 Síguenos para un dato curioso cada día.",
+ "tags": [
+  "datoscuriosos",
+  "sabiasque",
+  "animales",
+  "vacas",
+  "ciencia",
+  "aprendeentiktok"
+ ],
+ "yt_title": "Las vacas tienen MEJORES AMIGAS 🐄💕 #shorts",
+ "sources": "Krista McLennan, Univ. de Northampton (2013)"
+}

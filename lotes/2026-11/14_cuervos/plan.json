@@ -1,0 +1,107 @@
+{
+ "n": 14,
+ "slug": "cuervos",
+ "date": "2026-12-06",
+ "script": [
+  {
+   "say": "Los cuervos recuerdan tu cara… y te guardan rencor.",
+   "show": [
+    [
+     "Los cuervos",
+     "W"
+    ],
+    [
+     "RECUERDAN",
+     "Y",
+     "box"
+    ],
+    [
+     "tu cara",
+     "W"
+    ]
+   ],
+   "emoji": [
+    "🐦",
+    "😠"
+   ],
+   "masc": "sospecha",
+   "meme": null,
+   "sfx": "dun_dun_dun",
+   "vol": 0.55
+  },
+  {
+   "say": "Un científico los capturó usando una máscara.",
+   "show": [
+    [
+     "Lo capturó un tipo con",
+     "W"
+    ],
+    [
+     "MÁSCARA",
+     "P",
+     "slam"
+    ]
+   ],
+   "emoji": [
+    "🎭"
+   ],
+   "masc": "serio",
+   "meme": null,
+   "sfx": "suspenso",
+   "vol": 0.45
+  },
+  {
+   "say": "Años después, al verla, los cuervos lo atacaban a gritos… y hasta otros cuervos se unían.",
+   "show": [
+    [
+     "Años después:",
+     "W"
+    ],
+    [
+     "LO ATACABAN",
+     "C",
+     "box"
+    ]
+   ],
+   "emoji": [
+    "📢"
+   ],
+   "masc": null,
+   "meme": "perro_furioso",
+   "sfx": "airhorn",
+   "vol": 0.4
+  },
+  {
+   "say": "Un dato… cada día.",
+   "show": [
+    [
+     "Un dato…",
+     "W"
+    ],
+    [
+     "CADA DÍA",
+     "Y",
+     "slam"
+    ]
+   ],
+   "emoji": [
+    "🧠"
+   ],
+   "masc": "enojo",
+   "meme": null,
+   "sfx": "tada",
+   "vol": 0.45
+  }
+ ],
+ "caption": "Los cuervos recuerdan tu cara… y te guardan rencor 🐦 Un científico los capturó con una máscara y, años después, al verla lo atacaban a gritos. ¿Lo sabías? 👇 Síguenos para un dato curioso cada día.",
+ "tags": [
+  "datoscuriosos",
+  "sabiasque",
+  "cuervos",
+  "animales",
+  "ciencia",
+  "aprendeentiktok"
+ ],
+ "yt_title": "Los cuervos RECUERDAN tu cara (y te odian) 🐦 #shorts",
+ "sources": "John Marzluff, Univ. de Washington; Discover Magazine"
+}

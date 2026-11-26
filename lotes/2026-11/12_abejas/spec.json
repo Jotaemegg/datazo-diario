@@ -1,0 +1,275 @@
+{
+ "tag": "DATO CURIOSO",
+ "voice": "12_abejas/voz.mp3",
+ "sfx": [
+  {
+   "name": "vine_boom",
+   "t": 0.59,
+   "vol": 0.55
+  },
+  {
+   "name": "camara",
+   "t": 3.94,
+   "vol": 0.5
+  },
+  {
+   "name": "oh_my_god",
+   "t": 8.42,
+   "vol": 0.5
+  },
+  {
+   "name": "tada",
+   "t": 12.68,
+   "vol": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "dur": 2.7,
+   "elements": [
+    {
+     "type": "words",
+     "y": 560,
+     "lines": [
+      [
+       [
+        "Las",
+        84,
+        "W",
+        0.05
+       ],
+       [
+        "abejas",
+        84,
+        "W",
+        0.13
+       ]
+      ],
+      [
+       [
+        "RECONOCEN",
+        130,
+        "Y",
+        0.59,
+        "box"
+       ]
+      ],
+      [
+       [
+        "tu",
+        84,
+        "W",
+        1.13
+       ],
+       [
+        "cara",
+        84,
+        "W",
+        1.21
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "emoji",
+     "char": "🐝",
+     "x": 340,
+     "y": 1030,
+     "size": 200,
+     "t": 0.25,
+     "anim": "float"
+    },
+    {
+     "type": "emoji",
+     "char": "👤",
+     "x": 740,
+     "y": 1030,
+     "size": 200,
+     "t": 0.4,
+     "anim": "bounce"
+    },
+    {
+     "type": "mascota",
+     "tag": "shock",
+     "x": 540,
+     "y": 1420,
+     "size": 470,
+     "t": 0.59,
+     "anim": "shake"
+    }
+   ],
+   "punch": [
+    0.59
+   ],
+   "cover_until": 2.7
+  },
+  {
+   "dur": 3.85,
+   "elements": [
+    {
+     "type": "words",
+     "y": 560,
+     "lines": [
+      [
+       [
+        "Eligieron",
+        84,
+        "W",
+        0.05
+       ],
+       [
+        "una",
+        84,
+        "W",
+        0.13
+       ],
+       [
+        "cara",
+        84,
+        "W",
+        0.21
+       ]
+      ],
+      [
+       [
+        "ENTRE VARIAS",
+        112,
+        "C",
+        1.24,
+        "slam"
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "emoji",
+     "char": "📸",
+     "x": 540,
+     "y": 1030,
+     "size": 200,
+     "t": 0.25,
+     "anim": "bounce"
+    },
+    {
+     "type": "mascota",
+     "tag": "sospecha",
+     "x": 540,
+     "y": 1420,
+     "size": 470,
+     "t": 0.6,
+     "anim": "bob"
+    }
+   ]
+  },
+  {
+   "dur": 5.83,
+   "elements": [
+    {
+     "type": "words",
+     "y": 560,
+     "lines": [
+      [
+       [
+        "La",
+        84,
+        "W",
+        0.05
+       ],
+       [
+        "recordaban",
+        84,
+        "W",
+        0.13
+       ]
+      ],
+      [
+       [
+        "DÍAS DESPUÉS",
+        112,
+        "P",
+        1.88,
+        "box"
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "meme",
+     "tag": "buho_ojos",
+     "x": 540,
+     "y": 1180,
+     "size": 430,
+     "t": 1.88,
+     "rot": 4
+    },
+    {
+     "type": "emoji",
+     "char": "🧠",
+     "x": 540,
+     "y": 1450,
+     "size": 200,
+     "t": 0.25,
+     "anim": "pulse"
+    }
+   ]
+  },
+  {
+   "dur": 1.87,
+   "elements": [
+    {
+     "type": "words",
+     "y": 560,
+     "lines": [
+      [
+       [
+        "Un",
+        84,
+        "W",
+        0.05
+       ],
+       [
+        "dato…",
+        84,
+        "W",
+        0.13
+       ]
+      ],
+      [
+       [
+        "CADA DÍA",
+        130,
+        "Y",
+        0.3,
+        "slam"
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "emoji",
+     "char": "🧠",
+     "x": 540,
+     "y": 1030,
+     "size": 200,
+     "t": 0.25,
+     "anim": "wiggle"
+    },
+    {
+     "type": "mascota",
+     "tag": "risa",
+     "x": 540,
+     "y": 1420,
+     "size": 470,
+     "t": 0.3,
+     "anim": "bob"
+    },
+    {
+     "type": "confetti",
+     "x": 540,
+     "y": 700,
+     "t": 0.4
+    }
+   ]
+  }
+ ]
+}

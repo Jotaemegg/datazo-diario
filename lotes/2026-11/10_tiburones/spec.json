@@ -1,0 +1,280 @@
+{
+ "tag": "DATO CURIOSO",
+ "voice": "10_tiburones/voz.mp3",
+ "sfx": [
+  {
+   "name": "dun_dun_dun",
+   "t": 0.68,
+   "vol": 0.55
+  },
+  {
+   "name": "reloj_tictac",
+   "t": 3.95,
+   "vol": 0.4
+  },
+  {
+   "name": "huh_pregunta",
+   "t": 8.65,
+   "vol": 0.6
+  },
+  {
+   "name": "tada",
+   "t": 12.53,
+   "vol": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "dur": 3.11,
+   "elements": [
+    {
+     "type": "words",
+     "y": 560,
+     "lines": [
+      [
+       [
+        "Los",
+        84,
+        "W",
+        0.05
+       ],
+       [
+        "tiburones",
+        84,
+        "W",
+        0.13
+       ],
+       [
+        "son",
+        84,
+        "W",
+        0.21
+       ]
+      ],
+      [
+       [
+        "MÁS VIEJOS",
+        112,
+        "Y",
+        0.68,
+        "box"
+       ]
+      ],
+      [
+       [
+        "que",
+        84,
+        "W",
+        1.31
+       ],
+       [
+        "los",
+        84,
+        "W",
+        1.39
+       ],
+       [
+        "árboles",
+        84,
+        "W",
+        1.47
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "emoji",
+     "char": "🦈",
+     "x": 340,
+     "y": 1030,
+     "size": 200,
+     "t": 0.25,
+     "anim": "float"
+    },
+    {
+     "type": "emoji",
+     "char": "🌳",
+     "x": 740,
+     "y": 1030,
+     "size": 200,
+     "t": 0.4,
+     "anim": "bounce"
+    },
+    {
+     "type": "mascota",
+     "tag": "shock",
+     "x": 540,
+     "y": 1420,
+     "size": 470,
+     "t": 0.6,
+     "anim": "shake"
+    }
+   ],
+   "cover_until": 3.11
+  },
+  {
+   "dur": 3.84,
+   "elements": [
+    {
+     "type": "words",
+     "y": 560,
+     "lines": [
+      [
+       [
+        "Tiburones:",
+        84,
+        "W",
+        0.05
+       ]
+      ],
+      [
+       [
+        "450 MILLONES",
+        112,
+        "C",
+        0.84,
+        "slam"
+       ]
+      ],
+      [
+       [
+        "de",
+        84,
+        "W",
+        1.63
+       ],
+       [
+        "años",
+        84,
+        "W",
+        1.71
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "emoji",
+     "char": "🦈",
+     "x": 540,
+     "y": 1030,
+     "size": 200,
+     "t": 0.25,
+     "anim": "bounce"
+    },
+    {
+     "type": "mascota",
+     "tag": "pensando",
+     "x": 540,
+     "y": 1420,
+     "size": 470,
+     "t": 0.6,
+     "anim": "bob"
+    }
+   ]
+  },
+  {
+   "dur": 5.28,
+   "elements": [
+    {
+     "type": "words",
+     "y": 560,
+     "lines": [
+      [
+       [
+        "Árboles:",
+        84,
+        "W",
+        0.05
+       ]
+      ],
+      [
+       [
+        "385 MILLONES",
+        112,
+        "P",
+        1.7,
+        "box"
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "meme",
+     "tag": "cabra_juzgando",
+     "x": 540,
+     "y": 1180,
+     "size": 430,
+     "t": 1.7,
+     "rot": 4
+    },
+    {
+     "type": "emoji",
+     "char": "🌳",
+     "x": 540,
+     "y": 1450,
+     "size": 200,
+     "t": 0.25,
+     "anim": "pulse"
+    }
+   ]
+  },
+  {
+   "dur": 1.86,
+   "elements": [
+    {
+     "type": "words",
+     "y": 560,
+     "lines": [
+      [
+       [
+        "Un",
+        84,
+        "W",
+        0.05
+       ],
+       [
+        "dato…",
+        84,
+        "W",
+        0.13
+       ]
+      ],
+      [
+       [
+        "CADA DÍA",
+        130,
+        "Y",
+        0.3,
+        "slam"
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "emoji",
+     "char": "🧠",
+     "x": 540,
+     "y": 1030,
+     "size": 200,
+     "t": 0.25,
+     "anim": "wiggle"
+    },
+    {
+     "type": "mascota",
+     "tag": "eureka",
+     "x": 540,
+     "y": 1420,
+     "size": 470,
+     "t": 0.3,
+     "anim": "bob"
+    },
+    {
+     "type": "confetti",
+     "x": 540,
+     "y": 700,
+     "t": 0.4
+    }
+   ]
+  }
+ ]
+}

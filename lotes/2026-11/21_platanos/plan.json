@@ -1,0 +1,107 @@
+{
+ "n": 21,
+ "slug": "platanos",
+ "date": "2026-12-10",
+ "script": [
+  {
+   "say": "Los plátanos son ligeramente radiactivos.",
+   "show": [
+    [
+     "Los plátanos son",
+     "W"
+    ],
+    [
+     "RADIACTIVOS",
+     "Y",
+     "box"
+    ]
+   ],
+   "emoji": [
+    "🍌",
+    "☢️"
+   ],
+   "masc": "shock",
+   "meme": null,
+   "sfx": "glitch",
+   "vol": 0.45
+  },
+  {
+   "say": "Tienen potasio, y una pequeñísima parte es potasio cuarenta, que es radiactivo.",
+   "show": [
+    [
+     "Culpa del",
+     "W"
+    ],
+    [
+     "POTASIO-40",
+     "C",
+     "slam"
+    ]
+   ],
+   "emoji": [
+    "⚛️"
+   ],
+   "masc": "pensando",
+   "meme": null,
+   "sfx": "riser",
+   "vol": 0.4
+  },
+  {
+   "say": "Pero tranquilo: comer uno equivale a una dosis minúscula, y tu cuerpo elimina el exceso.",
+   "show": [
+    [
+     "Dosis",
+     "W"
+    ],
+    [
+     "MINÚSCULA",
+     "P",
+     "box"
+    ],
+    [
+     "tranquilo",
+     "W"
+    ]
+   ],
+   "emoji": [
+    "😌"
+   ],
+   "masc": null,
+   "meme": "mono_relajado",
+   "sfx": "aww",
+   "vol": 0.5
+  },
+  {
+   "say": "Un dato… cada día.",
+   "show": [
+    [
+     "Un dato…",
+     "W"
+    ],
+    [
+     "CADA DÍA",
+     "Y",
+     "slam"
+    ]
+   ],
+   "emoji": [
+    "🧠"
+   ],
+   "masc": "risa",
+   "meme": null,
+   "sfx": "tada",
+   "vol": 0.45
+  }
+ ],
+ "caption": "Los plátanos son ligeramente radiactivos 🍌☢️ Tienen potasio, y una pequeñísima parte es potasio-40. Pero tranquilo: la dosis es minúscula y tu cuerpo elimina el exceso. ¿Lo sabías? 👇 Síguenos para un dato curioso cada día.",
+ "tags": [
+  "datoscuriosos",
+  "sabiasque",
+  "ciencia",
+  "quimica",
+  "platano",
+  "aprendeentiktok"
+ ],
+ "yt_title": "Los plátanos son RADIACTIVOS 🍌☢️ #shorts",
+ "sources": "Universidad de Groningen; EPA (dosis equivalente a un plátano)"
+}

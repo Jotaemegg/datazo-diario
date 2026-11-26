@@ -161,3 +161,15 @@ python engine.py hoy/spec.json hoy/video.mp4
   3. **YouTube** (app): + → Video corto → elegir el video → título (máx. 100 caracteres) → descripción →
      Audiencia: "No, no es contenido para niños" → "Contenido alterado o sintético": Sí → Subir video corto.
 - Si quedan **3–5 publicaciones**, avisa en el mensaje: "Quedan X publicaciones de Metricool este mes".
+
+## Lotes (producir semanas de una vez)
+1. Escribir los planes en `lotes/<mes>/plans.py` (helper `S(say, show, emoji, masc, meme, sfx, vol)`), ejecutarlo → `NN_slug/plan.json`.
+2. Voz: una llamada `creative_generate_speech` por video (generations_count 1, sin reintentos), descargar y recortar silencio inicial (`ffmpeg -nostdin ... silenceremove`; sin `-nostdin` ffmpeg se come el stdin del bucle).
+3. `python batch.py plan.json voz.mp3 spec.json` → corta escenas en los silencios y arma el layout.
+4. Portada: poner `cover_until = dur` en la escena 0 para que la frase gancho COMPLETA se vea en el frame 0; revisar con `--preview 0`.
+5. Render y programar: YouTube con "Programar" (todo el lote), TikTok Studio con programación (máx. 10 días adelante).
+
+## Hashtags (TikTok)
+- Escribir `#tag`, esperar ~2 s y pulsar Enter para elegir la sugerencia: así se vuelve entidad (`span.mention`). Si quedan como texto plano NO funcionan.
+- No mencionar @datazo.diario_ en el caption (se rompe en "@datazo").
+- Antes de subir: confirmar que la cuenta activa es Datazo Diario.

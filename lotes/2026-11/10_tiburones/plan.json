@@ -1,0 +1,111 @@
+{
+ "n": 10,
+ "slug": "tiburones",
+ "date": "2026-12-02",
+ "script": [
+  {
+   "say": "Los tiburones existen desde antes que los árboles.",
+   "show": [
+    [
+     "Los tiburones son",
+     "W"
+    ],
+    [
+     "MÁS VIEJOS",
+     "Y",
+     "box"
+    ],
+    [
+     "que los árboles",
+     "W"
+    ]
+   ],
+   "emoji": [
+    "🦈",
+    "🌳"
+   ],
+   "masc": "shock",
+   "meme": null,
+   "sfx": "dun_dun_dun",
+   "vol": 0.55
+  },
+  {
+   "say": "Aparecieron hace unos cuatrocientos cincuenta millones de años.",
+   "show": [
+    [
+     "Tiburones:",
+     "W"
+    ],
+    [
+     "450 MILLONES",
+     "C",
+     "slam"
+    ],
+    [
+     "de años",
+     "W"
+    ]
+   ],
+   "emoji": [
+    "🦈"
+   ],
+   "masc": "pensando",
+   "meme": null,
+   "sfx": "reloj_tictac",
+   "vol": 0.4
+  },
+  {
+   "say": "Los primeros árboles llegaron hace unos trescientos ochenta y cinco millones.",
+   "show": [
+    [
+     "Árboles:",
+     "W"
+    ],
+    [
+     "385 MILLONES",
+     "P",
+     "box"
+    ]
+   ],
+   "emoji": [
+    "🌳"
+   ],
+   "masc": null,
+   "meme": "cabra_juzgando",
+   "sfx": "huh_pregunta",
+   "vol": 0.6
+  },
+  {
+   "say": "Un dato… cada día.",
+   "show": [
+    [
+     "Un dato…",
+     "W"
+    ],
+    [
+     "CADA DÍA",
+     "Y",
+     "slam"
+    ]
+   ],
+   "emoji": [
+    "🧠"
+   ],
+   "masc": "eureka",
+   "meme": null,
+   "sfx": "tada",
+   "vol": 0.45
+  }
+ ],
+ "caption": "Los tiburones existen desde antes que los árboles 🦈🌳 Aparecieron hace unos 450 millones de años; los primeros árboles, hace unos 385 millones. ¿Lo sabías? 👇 Síguenos para un dato curioso cada día.",
+ "tags": [
+  "datoscuriosos",
+  "sabiasque",
+  "tiburones",
+  "animales",
+  "ciencia",
+  "aprendeentiktok"
+ ],
+ "yt_title": "Los tiburones son MÁS VIEJOS que los árboles 🦈 #shorts",
+ "sources": "Discover Wildlife (BBC); Smithsonian Magazine"
+}

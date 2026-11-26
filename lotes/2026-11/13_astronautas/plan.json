@@ -1,0 +1,111 @@
+{
+ "n": 13,
+ "slug": "astronautas",
+ "date": "2026-12-05",
+ "script": [
+  {
+   "say": "Los astronautas crecen en el espacio.",
+   "show": [
+    [
+     "Los astronautas",
+     "W"
+    ],
+    [
+     "CRECEN",
+     "Y",
+     "box"
+    ],
+    [
+     "en el espacio",
+     "W"
+    ]
+   ],
+   "emoji": [
+    "🧑‍🚀",
+    "📏"
+   ],
+   "masc": "shock",
+   "meme": null,
+   "sfx": "vine_boom",
+   "vol": 0.55
+  },
+  {
+   "say": "Sin gravedad, la columna se estira y pueden ganar hasta un tres por ciento de altura.",
+   "show": [
+    [
+     "Hasta",
+     "W"
+    ],
+    [
+     "+3 %",
+     "C",
+     "slam"
+    ],
+    [
+     "de altura",
+     "W"
+    ]
+   ],
+   "emoji": [
+    "🦴"
+   ],
+   "masc": "pensando",
+   "meme": null,
+   "sfx": "riser",
+   "vol": 0.45
+  },
+  {
+   "say": "Pero al volver a la Tierra, la gravedad los encoge otra vez.",
+   "show": [
+    [
+     "Al volver:",
+     "W"
+    ],
+    [
+     "SE ENCOGEN",
+     "P",
+     "box"
+    ]
+   ],
+   "emoji": [
+    "🌍"
+   ],
+   "masc": null,
+   "meme": "triste_perro",
+   "sfx": "trombon_triste",
+   "vol": 0.5
+  },
+  {
+   "say": "Un dato… cada día.",
+   "show": [
+    [
+     "Un dato…",
+     "W"
+    ],
+    [
+     "CADA DÍA",
+     "Y",
+     "slam"
+    ]
+   ],
+   "emoji": [
+    "🧠"
+   ],
+   "masc": "risa",
+   "meme": null,
+   "sfx": "tada",
+   "vol": 0.45
+  }
+ ],
+ "caption": "Los astronautas crecen en el espacio 🧑‍🚀📏 Sin gravedad la columna se estira y pueden ganar hasta un 3 % de altura… pero al volver a la Tierra se encogen otra vez. ¿Lo sabías? 👇 Síguenos para un dato curioso cada día.",
+ "tags": [
+  "datoscuriosos",
+  "sabiasque",
+  "espacio",
+  "nasa",
+  "ciencia",
+  "aprendeentiktok"
+ ],
+ "yt_title": "Los astronautas CRECEN en el espacio 🧑‍🚀 #shorts",
+ "sources": "NASA; Space.com"
+}

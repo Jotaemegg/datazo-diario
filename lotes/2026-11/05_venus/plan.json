@@ -1,0 +1,12 @@
+{"slug":"venus","date":"2026-11-27",
+ "script":[
+  {"say":"Un día en Venus dura más que su año.","show":[["Un día en","W"],["VENUS","Y","box"],["dura más que","W"],["SU AÑO","P","slam"]],"emoji":["🪐","⏳"],"masc":"shock","sfx":"vine_boom"},
+  {"say":"Venus gira tan lento que una vuelta sobre sí mismo le toma doscientos cuarenta y tres días terrestres","show":[["Una vuelta sobre sí:","W"],["243 DÍAS","C","box"]],"emoji":["🐢","🌍"],"masc":"pensando","sfx":"reloj_tictac","vol":0.4},
+  {"say":"pero darle la vuelta al Sol, solo doscientos veinticinco.","show":[["La vuelta al Sol:","W"],["225 DÍAS","Y","slam"]],"emoji":["☀️"],"meme":"sorprendido_mono","sfx":"gasp"},
+  {"say":"Y encima gira al revés: allí el Sol sale por el oeste.","show":[["Gira al revés:","W"],["el Sol sale por el","W"],["OESTE","P","box"]],"emoji":["🌅","🔄"],"masc":"duda","sfx":"huh_gato","vol":0.7},
+  {"say":"Un dato… cada día.","show":[["Un dato…","W"],["CADA DÍA","Y","slam"]],"emoji":["🧠"],"masc":"feliz","sfx":"tada","vol":0.5}
+ ],
+ "caption":"Un día en Venus dura más que su año 🪐 Gira tan lento que una vuelta sobre sí mismo le toma 243 días… y darle la vuelta al Sol, solo 225. Y encima allí el Sol sale por el oeste. ¿Lo sabías? 👇 Síguenos para un dato curioso cada día.",
+ "tags":["datoscuriosos","sabiasque","ciencia","espacio","venus","aprendeentiktok"],
+ "yt_title":"Un día en Venus dura más que su año 🪐 #shorts",
+ "sources":"NASA (Venus facts), ESA"}

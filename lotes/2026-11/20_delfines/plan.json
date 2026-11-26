@@ -1,0 +1,104 @@
+{
+ "n": 20,
+ "slug": "delfines",
+ "date": "2026-12-09",
+ "script": [
+  {
+   "say": "Los delfines duermen con medio cerebro.",
+   "show": [
+    [
+     "Los delfines duermen con",
+     "W"
+    ],
+    [
+     "MEDIO CEREBRO",
+     "Y",
+     "box"
+    ]
+   ],
+   "emoji": [
+    "🐬",
+    "🧠"
+   ],
+   "masc": "shock",
+   "meme": null,
+   "sfx": "vine_boom",
+   "vol": 0.55
+  },
+  {
+   "say": "Una mitad descansa mientras la otra vigila y les recuerda subir a respirar.",
+   "show": [
+    [
+     "Una mitad duerme,",
+     "W"
+    ],
+    [
+     "LA OTRA VIGILA",
+     "C",
+     "slam"
+    ]
+   ],
+   "emoji": [
+    "😴",
+    "👁️"
+   ],
+   "masc": "dormido",
+   "meme": null,
+   "sfx": "ronquido",
+   "vol": 0.5
+  },
+  {
+   "say": "Por eso duermen con un ojo abierto… y pueden seguir alerta durante días.",
+   "show": [
+    [
+     "Duermen con un",
+     "W"
+    ],
+    [
+     "OJO ABIERTO",
+     "P",
+     "box"
+    ]
+   ],
+   "emoji": [
+    "👁️"
+   ],
+   "masc": null,
+   "meme": "gato_intenso",
+   "sfx": "suspenso",
+   "vol": 0.45
+  },
+  {
+   "say": "Un dato… cada día.",
+   "show": [
+    [
+     "Un dato…",
+     "W"
+    ],
+    [
+     "CADA DÍA",
+     "Y",
+     "slam"
+    ]
+   ],
+   "emoji": [
+    "🧠"
+   ],
+   "masc": "feliz",
+   "meme": null,
+   "sfx": "tada",
+   "vol": 0.45
+  }
+ ],
+ "caption": "Los delfines duermen con medio cerebro 🐬🧠 Una mitad descansa mientras la otra vigila y les recuerda subir a respirar; por eso duermen con un ojo abierto. ¿Lo sabías? 👇 Síguenos para un dato curioso cada día.",
+ "tags": [
+  "datoscuriosos",
+  "sabiasque",
+  "delfines",
+  "animales",
+  "oceano",
+  "aprendeentiktok"
+ ],
+ "yt_title": "Los delfines duermen con MEDIO cerebro 🐬 #shorts",
+ "sources": "Live Science; Smithsonian Magazine"
+}

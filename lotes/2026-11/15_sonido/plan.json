@@ -1,0 +1,104 @@
+{
+ "n": 15,
+ "slug": "sonido",
+ "date": "2026-12-07",
+ "script": [
+  {
+   "say": "En el espacio nadie puede escucharte gritar.",
+   "show": [
+    [
+     "En el espacio",
+     "W"
+    ],
+    [
+     "NADIE TE OYE",
+     "P",
+     "box"
+    ]
+   ],
+   "emoji": [
+    "🌌",
+    "🔇"
+   ],
+   "masc": "grito",
+   "meme": null,
+   "sfx": "faaah",
+   "vol": 0.4
+  },
+  {
+   "say": "El sonido necesita aire, agua o algo que vibre para viajar.",
+   "show": [
+    [
+     "El sonido necesita",
+     "W"
+    ],
+    [
+     "ALGO QUE VIBRE",
+     "C",
+     "slam"
+    ]
+   ],
+   "emoji": [
+    "🌬️",
+    "💧"
+   ],
+   "masc": "pensando",
+   "meme": null,
+   "sfx": "burbuja_pop",
+   "vol": 0.5
+  },
+  {
+   "say": "Y el espacio es casi un vacío total: allí reina el silencio.",
+   "show": [
+    [
+     "Casi vacío:",
+     "W"
+    ],
+    [
+     "SILENCIO",
+     "Y",
+     "box"
+    ]
+   ],
+   "emoji": [
+    "🤫"
+   ],
+   "masc": null,
+   "meme": "gato_negro_misterio",
+   "sfx": "glitch",
+   "vol": 0.4
+  },
+  {
+   "say": "Un dato… cada día.",
+   "show": [
+    [
+     "Un dato…",
+     "W"
+    ],
+    [
+     "CADA DÍA",
+     "Y",
+     "slam"
+    ]
+   ],
+   "emoji": [
+    "🧠"
+   ],
+   "masc": "feliz",
+   "meme": null,
+   "sfx": "tada",
+   "vol": 0.45
+  }
+ ],
+ "caption": "En el espacio nadie puede escucharte gritar 🌌🔇 El sonido necesita aire, agua o algo que vibre para viajar, y el espacio es casi un vacío total. ¿Lo sabías? 👇 Síguenos para un dato curioso cada día.",
+ "tags": [
+  "datoscuriosos",
+  "sabiasque",
+  "espacio",
+  "fisica",
+  "ciencia",
+  "aprendeentiktok"
+ ],
+ "yt_title": "En el espacio NADIE te oye gritar 🌌 #shorts",
+ "sources": "NASA"
+}

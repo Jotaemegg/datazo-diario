@@ -1,0 +1,108 @@
+{
+ "n": 18,
+ "slug": "rayo",
+ "date": "2026-12-08",
+ "script": [
+  {
+   "say": "Un rayo es cinco veces más caliente que la superficie del Sol.",
+   "show": [
+    [
+     "Un rayo es",
+     "W"
+    ],
+    [
+     "5 VECES",
+     "Y",
+     "box"
+    ],
+    [
+     "más caliente que el Sol",
+     "W"
+    ]
+   ],
+   "emoji": [
+    "⚡",
+    "☀️"
+   ],
+   "masc": "shock",
+   "meme": null,
+   "sfx": "boom_dramatico",
+   "vol": 0.55
+  },
+  {
+   "say": "Calienta el aire a unos treinta mil grados en una fracción de segundo.",
+   "show": [
+    [
+     "El aire llega a",
+     "W"
+    ],
+    [
+     "30.000 °C",
+     "P",
+     "slam"
+    ]
+   ],
+   "emoji": [
+    "🌡️",
+    "🔥"
+   ],
+   "masc": "grito",
+   "meme": null,
+   "sfx": "airhorn",
+   "vol": 0.35
+  },
+  {
+   "say": "Ese aire explota hacia afuera… y eso es el trueno.",
+   "show": [
+    [
+     "Ese estallido es el",
+     "W"
+    ],
+    [
+     "TRUENO",
+     "C",
+     "box"
+    ]
+   ],
+   "emoji": [
+    "💥"
+   ],
+   "masc": null,
+   "meme": "gato_grito_bostezo",
+   "sfx": "tubo_metal",
+   "vol": 0.4
+  },
+  {
+   "say": "Un dato… cada día.",
+   "show": [
+    [
+     "Un dato…",
+     "W"
+    ],
+    [
+     "CADA DÍA",
+     "Y",
+     "slam"
+    ]
+   ],
+   "emoji": [
+    "🧠"
+   ],
+   "masc": "eureka",
+   "meme": null,
+   "sfx": "tada",
+   "vol": 0.45
+  }
+ ],
+ "caption": "Un rayo es unas 5 veces más caliente que la superficie del Sol ⚡☀️ Calienta el aire a unos 30.000 °C en una fracción de segundo, y esa explosión de aire es el trueno. ¿Lo sabías? 👇 Síguenos para un dato curioso cada día.",
+ "tags": [
+  "datoscuriosos",
+  "sabiasque",
+  "ciencia",
+  "clima",
+  "rayos",
+  "aprendeentiktok"
+ ],
+ "yt_title": "Un rayo es 5 VECES más caliente que el Sol ⚡ #shorts",
+ "sources": "NOAA (National Weather Service, SciJinks)"
+}

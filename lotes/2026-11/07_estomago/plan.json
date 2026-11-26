@@ -1,0 +1,108 @@
+{
+ "n": 7,
+ "slug": "estomago",
+ "date": "2026-11-29",
+ "script": [
+  {
+   "say": "Tu estómago se renueva por dentro cada pocos días.",
+   "show": [
+    [
+     "Tu estómago se",
+     "W"
+    ],
+    [
+     "RENUEVA",
+     "Y",
+     "box"
+    ],
+    [
+     "cada pocos días",
+     "W"
+    ]
+   ],
+   "emoji": [
+    "🍽️",
+    "🔄"
+   ],
+   "masc": "shock",
+   "meme": null,
+   "sfx": "vine_boom",
+   "vol": 0.55
+  },
+  {
+   "say": "Su ácido es tan fuerte que daña sus propias células.",
+   "show": [
+    [
+     "Su ácido daña",
+     "W"
+    ],
+    [
+     "SUS PROPIAS CÉLULAS",
+     "P",
+     "slam"
+    ]
+   ],
+   "emoji": [
+    "🧪",
+    "🔥"
+   ],
+   "masc": "enojo",
+   "meme": null,
+   "sfx": "buzzer_fuerte",
+   "vol": 0.45
+  },
+  {
+   "say": "Por eso el revestimiento se reemplaza entero cada tres a cinco días.",
+   "show": [
+    [
+     "Revestimiento nuevo cada",
+     "W"
+    ],
+    [
+     "3 A 5 DÍAS",
+     "C",
+     "box"
+    ]
+   ],
+   "emoji": [
+    "🧱"
+   ],
+   "masc": null,
+   "meme": "hamster_sorprendido",
+   "sfx": "gasp",
+   "vol": 0.55
+  },
+  {
+   "say": "Un dato… cada día.",
+   "show": [
+    [
+     "Un dato…",
+     "W"
+    ],
+    [
+     "CADA DÍA",
+     "Y",
+     "slam"
+    ]
+   ],
+   "emoji": [
+    "🧠"
+   ],
+   "masc": "eureka",
+   "meme": null,
+   "sfx": "tada",
+   "vol": 0.45
+  }
+ ],
+ "caption": "Tu estómago se renueva por dentro cada pocos días 🍽️ Su ácido es tan fuerte que daña sus propias células, así que el revestimiento se reemplaza cada 3 a 5 días. ¿Lo sabías? 👇 Síguenos para un dato curioso cada día.",
+ "tags": [
+  "datoscuriosos",
+  "sabiasque",
+  "cuerpohumano",
+  "ciencia",
+  "salud",
+  "aprendeentiktok"
+ ],
+ "yt_title": "Tu estómago se RENUEVA cada pocos días 🍽️ #shorts",
+ "sources": "Univ. de Alaska (Alaska Science Forum); HowStuffWorks"
+}

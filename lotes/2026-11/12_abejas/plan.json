@@ -1,0 +1,108 @@
+{
+ "n": 12,
+ "slug": "abejas",
+ "date": "2026-12-04",
+ "script": [
+  {
+   "say": "Las abejas pueden reconocer rostros humanos.",
+   "show": [
+    [
+     "Las abejas",
+     "W"
+    ],
+    [
+     "RECONOCEN",
+     "Y",
+     "box"
+    ],
+    [
+     "tu cara",
+     "W"
+    ]
+   ],
+   "emoji": [
+    "🐝",
+    "👤"
+   ],
+   "masc": "shock",
+   "meme": null,
+   "sfx": "vine_boom",
+   "vol": 0.55
+  },
+  {
+   "say": "En un experimento aprendieron a elegir una cara entre varias fotos.",
+   "show": [
+    [
+     "Eligieron una cara",
+     "W"
+    ],
+    [
+     "ENTRE VARIAS",
+     "C",
+     "slam"
+    ]
+   ],
+   "emoji": [
+    "📸"
+   ],
+   "masc": "sospecha",
+   "meme": null,
+   "sfx": "camara",
+   "vol": 0.5
+  },
+  {
+   "say": "Y la recordaban días después, con un cerebro más pequeño que un grano de arroz.",
+   "show": [
+    [
+     "La recordaban",
+     "W"
+    ],
+    [
+     "DÍAS DESPUÉS",
+     "P",
+     "box"
+    ]
+   ],
+   "emoji": [
+    "🧠",
+    "🍚"
+   ],
+   "masc": null,
+   "meme": "buho_ojos",
+   "sfx": "oh_my_god",
+   "vol": 0.5
+  },
+  {
+   "say": "Un dato… cada día.",
+   "show": [
+    [
+     "Un dato…",
+     "W"
+    ],
+    [
+     "CADA DÍA",
+     "Y",
+     "slam"
+    ]
+   ],
+   "emoji": [
+    "🧠"
+   ],
+   "masc": "risa",
+   "meme": null,
+   "sfx": "tada",
+   "vol": 0.45
+  }
+ ],
+ "caption": "Las abejas pueden reconocer rostros humanos 🐝 En un experimento aprendieron a elegir una cara entre varias fotos y la recordaban días después. ¿Lo sabías? 👇 Síguenos para un dato curioso cada día.",
+ "tags": [
+  "datoscuriosos",
+  "sabiasque",
+  "abejas",
+  "animales",
+  "ciencia",
+  "aprendeentiktok"
+ ],
+ "yt_title": "Las abejas RECONOCEN tu cara 🐝 #shorts",
+ "sources": "Dyer et al., Journal of Experimental Biology (2005); Scientific American"
+}

@@ -1,0 +1,117 @@
+{
+ "n": 11,
+ "slug": "ballena",
+ "date": "2026-12-03",
+ "script": [
+  {
+   "say": "El corazón de la ballena azul pesa como un piano.",
+   "show": [
+    [
+     "El corazón de la",
+     "W"
+    ],
+    [
+     "BALLENA AZUL",
+     "C",
+     "box"
+    ],
+    [
+     "pesa como un",
+     "W"
+    ],
+    [
+     "PIANO",
+     "Y",
+     "slam"
+    ]
+   ],
+   "emoji": [
+    "🐋",
+    "🎹"
+   ],
+   "masc": "shock",
+   "meme": null,
+   "sfx": "boom_dramatico",
+   "vol": 0.55
+  },
+  {
+   "say": "Unos ciento ochenta kilos, y bombea unos doscientos litros de sangre por latido.",
+   "show": [
+    [
+     "Unos",
+     "W"
+    ],
+    [
+     "180 KILOS",
+     "P",
+     "box"
+    ],
+    [
+     "por latido: ~200 litros",
+     "W"
+    ]
+   ],
+   "emoji": [
+    "❤️",
+    "🩸"
+   ],
+   "masc": "pensando",
+   "meme": null,
+   "sfx": "redoble",
+   "vol": 0.4
+  },
+  {
+   "say": "Su latido se puede escuchar a kilómetros de distancia.",
+   "show": [
+    [
+     "Se oye a",
+     "W"
+    ],
+    [
+     "KILÓMETROS",
+     "Y",
+     "slam"
+    ]
+   ],
+   "emoji": [
+    "👂"
+   ],
+   "masc": null,
+   "meme": "hamster_sorprendido",
+   "sfx": "gasp",
+   "vol": 0.55
+  },
+  {
+   "say": "Un dato… cada día.",
+   "show": [
+    [
+     "Un dato…",
+     "W"
+    ],
+    [
+     "CADA DÍA",
+     "Y",
+     "slam"
+    ]
+   ],
+   "emoji": [
+    "🧠"
+   ],
+   "masc": "feliz",
+   "meme": null,
+   "sfx": "tada",
+   "vol": 0.45
+  }
+ ],
+ "caption": "El corazón de la ballena azul pesa como un piano 🐋❤️ Unos 180 kilos, bombea cientos de litros de sangre por latido y su latido se oye a kilómetros. ¿Lo sabías? 👇 Síguenos para un dato curioso cada día.",
+ "tags": [
+  "datoscuriosos",
+  "sabiasque",
+  "animales",
+  "oceano",
+  "ballenaazul",
+  "aprendeentiktok"
+ ],
+ "yt_title": "El corazón de la ballena azul pesa como un PIANO 🐋 #shorts",
+ "sources": "NOAA Fisheries; Guinness World Records"
+}

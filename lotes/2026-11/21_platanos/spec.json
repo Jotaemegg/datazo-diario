@@ -1,0 +1,260 @@
+{
+ "tag": "DATO CURIOSO",
+ "voice": "21_platanos/voz.mp3",
+ "sfx": [
+  {
+   "name": "glitch",
+   "t": 0.89,
+   "vol": 0.45
+  },
+  {
+   "name": "riser",
+   "t": 4.47,
+   "vol": 0.4
+  },
+  {
+   "name": "aww",
+   "t": 9.36,
+   "vol": 0.5
+  },
+  {
+   "name": "tada",
+   "t": 14.59,
+   "vol": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "dur": 2.79,
+   "elements": [
+    {
+     "type": "words",
+     "y": 560,
+     "lines": [
+      [
+       [
+        "Los",
+        84,
+        "W",
+        0.05
+       ],
+       [
+        "plátanos",
+        84,
+        "W",
+        0.13
+       ],
+       [
+        "son",
+        84,
+        "W",
+        0.21
+       ]
+      ],
+      [
+       [
+        "RADIACTIVOS",
+        112,
+        "Y",
+        0.89,
+        "box"
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "emoji",
+     "char": "🍌",
+     "x": 340,
+     "y": 1030,
+     "size": 200,
+     "t": 0.25,
+     "anim": "float"
+    },
+    {
+     "type": "emoji",
+     "char": "☢️",
+     "x": 740,
+     "y": 1030,
+     "size": 200,
+     "t": 0.4,
+     "anim": "bounce"
+    },
+    {
+     "type": "mascota",
+     "tag": "shock",
+     "x": 540,
+     "y": 1420,
+     "size": 470,
+     "t": 0.6,
+     "anim": "shake"
+    }
+   ],
+   "cover_until": 2.79
+  },
+  {
+   "dur": 5.2,
+   "elements": [
+    {
+     "type": "words",
+     "y": 560,
+     "lines": [
+      [
+       [
+        "Culpa",
+        84,
+        "W",
+        0.05
+       ],
+       [
+        "del",
+        84,
+        "W",
+        0.13
+       ]
+      ],
+      [
+       [
+        "POTASIO-40",
+        112,
+        "C",
+        1.68,
+        "slam"
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "emoji",
+     "char": "⚛️",
+     "x": 540,
+     "y": 1030,
+     "size": 200,
+     "t": 0.25,
+     "anim": "bounce"
+    },
+    {
+     "type": "mascota",
+     "tag": "pensando",
+     "x": 540,
+     "y": 1420,
+     "size": 470,
+     "t": 0.6,
+     "anim": "bob"
+    }
+   ]
+  },
+  {
+   "dur": 6.29,
+   "elements": [
+    {
+     "type": "words",
+     "y": 560,
+     "lines": [
+      [
+       [
+        "Dosis",
+        84,
+        "W",
+        0.05
+       ]
+      ],
+      [
+       [
+        "MINÚSCULA",
+        130,
+        "P",
+        1.37,
+        "box"
+       ]
+      ],
+      [
+       [
+        "tranquilo",
+        84,
+        "W",
+        2.69
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "meme",
+     "tag": "mono_relajado",
+     "x": 540,
+     "y": 1180,
+     "size": 430,
+     "t": 1.37,
+     "rot": 4
+    },
+    {
+     "type": "emoji",
+     "char": "😌",
+     "x": 540,
+     "y": 1450,
+     "size": 200,
+     "t": 0.25,
+     "anim": "pulse"
+    }
+   ]
+  },
+  {
+   "dur": 1.9,
+   "elements": [
+    {
+     "type": "words",
+     "y": 560,
+     "lines": [
+      [
+       [
+        "Un",
+        84,
+        "W",
+        0.05
+       ],
+       [
+        "dato…",
+        84,
+        "W",
+        0.13
+       ]
+      ],
+      [
+       [
+        "CADA DÍA",
+        130,
+        "Y",
+        0.31,
+        "slam"
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "emoji",
+     "char": "🧠",
+     "x": 540,
+     "y": 1030,
+     "size": 200,
+     "t": 0.25,
+     "anim": "wiggle"
+    },
+    {
+     "type": "mascota",
+     "tag": "risa",
+     "x": 540,
+     "y": 1420,
+     "size": 470,
+     "t": 0.31,
+     "anim": "bob"
+    },
+    {
+     "type": "confetti",
+     "x": 540,
+     "y": 700,
+     "t": 0.4
+    }
+   ]
+  }
+ ]
+}

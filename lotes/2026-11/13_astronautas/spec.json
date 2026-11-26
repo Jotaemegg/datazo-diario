@@ -1,0 +1,283 @@
+{
+ "tag": "DATO CURIOSO",
+ "voice": "13_astronautas/voz.mp3",
+ "sfx": [
+  {
+   "name": "vine_boom",
+   "t": 0.53,
+   "vol": 0.55
+  },
+  {
+   "name": "riser",
+   "t": 3.55,
+   "vol": 0.45
+  },
+  {
+   "name": "trombon_triste",
+   "t": 9.13,
+   "vol": 0.5
+  },
+  {
+   "name": "tada",
+   "t": 12.48,
+   "vol": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "dur": 2.4,
+   "elements": [
+    {
+     "type": "words",
+     "y": 560,
+     "lines": [
+      [
+       [
+        "Los",
+        84,
+        "W",
+        0.05
+       ],
+       [
+        "astronautas",
+        84,
+        "W",
+        0.13
+       ]
+      ],
+      [
+       [
+        "CRECEN",
+        130,
+        "Y",
+        0.53,
+        "box"
+       ]
+      ],
+      [
+       [
+        "en",
+        84,
+        "W",
+        1.0
+       ],
+       [
+        "el",
+        84,
+        "W",
+        1.08
+       ],
+       [
+        "espacio",
+        84,
+        "W",
+        1.16
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "emoji",
+     "char": "🧑‍🚀",
+     "x": 340,
+     "y": 1030,
+     "size": 200,
+     "t": 0.25,
+     "anim": "float"
+    },
+    {
+     "type": "emoji",
+     "char": "📏",
+     "x": 740,
+     "y": 1030,
+     "size": 200,
+     "t": 0.4,
+     "anim": "bounce"
+    },
+    {
+     "type": "mascota",
+     "tag": "shock",
+     "x": 540,
+     "y": 1420,
+     "size": 470,
+     "t": 0.53,
+     "anim": "shake"
+    }
+   ],
+   "punch": [
+    0.53
+   ],
+   "cover_until": 2.4
+  },
+  {
+   "dur": 5.27,
+   "elements": [
+    {
+     "type": "words",
+     "y": 560,
+     "lines": [
+      [
+       [
+        "Hasta",
+        84,
+        "W",
+        0.05
+       ]
+      ],
+      [
+       [
+        "+3 %",
+        130,
+        "C",
+        1.15,
+        "slam"
+       ]
+      ],
+      [
+       [
+        "de",
+        84,
+        "W",
+        2.25
+       ],
+       [
+        "altura",
+        84,
+        "W",
+        2.33
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "emoji",
+     "char": "🦴",
+     "x": 540,
+     "y": 1030,
+     "size": 200,
+     "t": 0.25,
+     "anim": "bounce"
+    },
+    {
+     "type": "mascota",
+     "tag": "pensando",
+     "x": 540,
+     "y": 1420,
+     "size": 470,
+     "t": 0.6,
+     "anim": "bob"
+    }
+   ]
+  },
+  {
+   "dur": 4.53,
+   "elements": [
+    {
+     "type": "words",
+     "y": 560,
+     "lines": [
+      [
+       [
+        "Al",
+        84,
+        "W",
+        0.05
+       ],
+       [
+        "volver:",
+        84,
+        "W",
+        0.13
+       ]
+      ],
+      [
+       [
+        "SE ENCOGEN",
+        112,
+        "P",
+        1.46,
+        "box"
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "meme",
+     "tag": "triste_perro",
+     "x": 540,
+     "y": 1180,
+     "size": 430,
+     "t": 1.46,
+     "rot": 4
+    },
+    {
+     "type": "emoji",
+     "char": "🌍",
+     "x": 540,
+     "y": 1450,
+     "size": 200,
+     "t": 0.25,
+     "anim": "pulse"
+    }
+   ]
+  },
+  {
+   "dur": 1.84,
+   "elements": [
+    {
+     "type": "words",
+     "y": 560,
+     "lines": [
+      [
+       [
+        "Un",
+        84,
+        "W",
+        0.05
+       ],
+       [
+        "dato…",
+        84,
+        "W",
+        0.13
+       ]
+      ],
+      [
+       [
+        "CADA DÍA",
+        130,
+        "Y",
+        0.29,
+        "slam"
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "emoji",
+     "char": "🧠",
+     "x": 540,
+     "y": 1030,
+     "size": 200,
+     "t": 0.25,
+     "anim": "wiggle"
+    },
+    {
+     "type": "mascota",
+     "tag": "risa",
+     "x": 540,
+     "y": 1420,
+     "size": 470,
+     "t": 0.29,
+     "anim": "bob"
+    },
+    {
+     "type": "confetti",
+     "x": 540,
+     "y": 700,
+     "t": 0.4
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "n": 8,
+ "slug": "koalas",
+ "date": "2026-11-30",
+ "script": [
+  {
+   "say": "Los koalas tienen huellas dactilares casi idénticas a las tuyas.",
+   "show": [
+    [
+     "Los koalas tienen",
+     "W"
+    ],
+    [
+     "TUS HUELLAS",
+     "Y",
+     "box"
+    ]
+   ],
+   "emoji": [
+    "🐨",
+    "👆"
+   ],
+   "masc": "shock",
+   "meme": null,
+   "sfx": "vine_boom",
+   "vol": 0.55
+  },
+  {
+   "say": "Ni con microscopio es fácil distinguirlas de las humanas.",
+   "show": [
+    [
+     "Ni con",
+     "W"
+    ],
+    [
+     "MICROSCOPIO",
+     "C",
+     "slam"
+    ],
+    [
+     "se distinguen",
+     "W"
+    ]
+   ],
+   "emoji": [
+    "🔬"
+   ],
+   "masc": "sospecha",
+   "meme": null,
+   "sfx": "suspenso",
+   "vol": 0.45
+  },
+  {
+   "say": "Y no son primates: esa similitud evolucionó por separado.",
+   "show": [
+    [
+     "Evolucionó",
+     "W"
+    ],
+    [
+     "POR SEPARADO",
+     "P",
+     "box"
+    ]
+   ],
+   "emoji": [
+    "🐒",
+    "🐨"
+   ],
+   "masc": null,
+   "meme": "mapache_sospecha",
+   "sfx": "huh_gato",
+   "vol": 0.7
+  },
+  {
+   "say": "Un dato… cada día.",
+   "show": [
+    [
+     "Un dato…",
+     "W"
+    ],
+    [
+     "CADA DÍA",
+     "Y",
+     "slam"
+    ]
+   ],
+   "emoji": [
+    "🧠"
+   ],
+   "masc": "feliz",
+   "meme": null,
+   "sfx": "tada",
+   "vol": 0.45
+  }
+ ],
+ "caption": "Los koalas tienen huellas dactilares casi idénticas a las humanas 🐨 Ni con microscopio es fácil distinguirlas, y esa similitud evolucionó por separado. ¿Lo sabías? 👇 Síguenos para un dato curioso cada día.",
+ "tags": [
+  "datoscuriosos",
+  "sabiasque",
+  "animales",
+  "koala",
+  "ciencia",
+  "aprendeentiktok"
+ ],
+ "yt_title": "Los koalas tienen huellas como las TUYAS 🐨 #shorts",
+ "sources": "PBS NOVA; Live Science (Henneberg, Univ. de Adelaida)"
+}

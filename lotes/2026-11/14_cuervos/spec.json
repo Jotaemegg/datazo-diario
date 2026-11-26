@@ -1,0 +1,289 @@
+{
+ "tag": "DATO CURIOSO",
+ "voice": "14_cuervos/voz.mp3",
+ "sfx": [
+  {
+   "name": "dun_dun_dun",
+   "t": 0.82,
+   "vol": 0.55
+  },
+  {
+   "name": "suspenso",
+   "t": 4.65,
+   "vol": 0.45
+  },
+  {
+   "name": "airhorn",
+   "t": 8.75,
+   "vol": 0.4
+  },
+  {
+   "name": "tada",
+   "t": 13.75,
+   "vol": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "dur": 3.76,
+   "elements": [
+    {
+     "type": "words",
+     "y": 560,
+     "lines": [
+      [
+       [
+        "Los",
+        84,
+        "W",
+        0.05
+       ],
+       [
+        "cuervos",
+        84,
+        "W",
+        0.13
+       ]
+      ],
+      [
+       [
+        "RECUERDAN",
+        130,
+        "Y",
+        0.82,
+        "box"
+       ]
+      ],
+      [
+       [
+        "tu",
+        84,
+        "W",
+        1.59
+       ],
+       [
+        "cara",
+        84,
+        "W",
+        1.67
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "emoji",
+     "char": "🐦",
+     "x": 340,
+     "y": 1030,
+     "size": 200,
+     "t": 0.25,
+     "anim": "float"
+    },
+    {
+     "type": "emoji",
+     "char": "😠",
+     "x": 740,
+     "y": 1030,
+     "size": 200,
+     "t": 0.4,
+     "anim": "bounce"
+    },
+    {
+     "type": "mascota",
+     "tag": "sospecha",
+     "x": 540,
+     "y": 1420,
+     "size": 470,
+     "t": 0.6,
+     "anim": "bob"
+    }
+   ],
+   "cover_until": 3.76
+  },
+  {
+   "dur": 2.77,
+   "elements": [
+    {
+     "type": "words",
+     "y": 560,
+     "lines": [
+      [
+       [
+        "Lo",
+        84,
+        "W",
+        0.05
+       ],
+       [
+        "capturó",
+        84,
+        "W",
+        0.13
+       ],
+       [
+        "un",
+        84,
+        "W",
+        0.21
+       ],
+       [
+        "tipo",
+        84,
+        "W",
+        0.29
+       ]
+      ],
+      [
+       [
+        "con",
+        84,
+        "W",
+        0.37
+       ]
+      ],
+      [
+       [
+        "MÁSCARA",
+        130,
+        "P",
+        0.89,
+        "slam"
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "emoji",
+     "char": "🎭",
+     "x": 540,
+     "y": 1030,
+     "size": 200,
+     "t": 0.25,
+     "anim": "bounce"
+    },
+    {
+     "type": "mascota",
+     "tag": "serio",
+     "x": 540,
+     "y": 1420,
+     "size": 470,
+     "t": 0.6,
+     "anim": "bob"
+    }
+   ]
+  },
+  {
+   "dur": 6.89,
+   "elements": [
+    {
+     "type": "words",
+     "y": 560,
+     "lines": [
+      [
+       [
+        "Años",
+        84,
+        "W",
+        0.05
+       ],
+       [
+        "después:",
+        84,
+        "W",
+        0.13
+       ]
+      ],
+      [
+       [
+        "LO ATACABAN",
+        112,
+        "C",
+        2.22,
+        "box"
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "meme",
+     "tag": "perro_furioso",
+     "x": 540,
+     "y": 1180,
+     "size": 430,
+     "t": 2.22,
+     "rot": 4
+    },
+    {
+     "type": "emoji",
+     "char": "📢",
+     "x": 540,
+     "y": 1450,
+     "size": 200,
+     "t": 0.25,
+     "anim": "pulse"
+    }
+   ],
+   "punch": [
+    2.22
+   ]
+  },
+  {
+   "dur": 1.96,
+   "elements": [
+    {
+     "type": "words",
+     "y": 560,
+     "lines": [
+      [
+       [
+        "Un",
+        84,
+        "W",
+        0.05
+       ],
+       [
+        "dato…",
+        84,
+        "W",
+        0.13
+       ]
+      ],
+      [
+       [
+        "CADA DÍA",
+        130,
+        "Y",
+        0.33,
+        "slam"
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "emoji",
+     "char": "🧠",
+     "x": 540,
+     "y": 1030,
+     "size": 200,
+     "t": 0.25,
+     "anim": "wiggle"
+    },
+    {
+     "type": "mascota",
+     "tag": "enojo",
+     "x": 540,
+     "y": 1420,
+     "size": 470,
+     "t": 0.33,
+     "anim": "shake"
+    },
+    {
+     "type": "confetti",
+     "x": 540,
+     "y": 700,
+     "t": 0.4
+    }
+   ]
+  }
+ ]
+}
