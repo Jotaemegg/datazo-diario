@@ -1,0 +1,107 @@
+{
+ "n": 37,
+ "slug": "ornitorrinco",
+ "date": "2026-12-26",
+ "script": [
+  {
+   "say": "El ornitorrinco brilla bajo luz ultravioleta.",
+   "show": [
+    [
+     "El ornitorrinco",
+     "W"
+    ],
+    [
+     "BRILLA",
+     "Y",
+     "box"
+    ],
+    [
+     "con luz UV",
+     "W"
+    ]
+   ],
+   "emoji": [
+    "🦆",
+    "💡"
+   ],
+   "masc": "shock",
+   "meme": null,
+   "sfx": "glitch",
+   "vol": 0.45
+  },
+  {
+   "say": "Su pelaje marrón se ve de color verde azulado.",
+   "show": [
+    [
+     "Se ve",
+     "W"
+    ],
+    [
+     "VERDE AZULADO",
+     "C",
+     "slam"
+    ]
+   ],
+   "emoji": [
+    "💚"
+   ],
+   "masc": "eureka",
+   "meme": null,
+   "sfx": "ding",
+   "vol": 0.55
+  },
+  {
+   "say": "Los científicos lo descubrieron en dos mil veinte, revisando ejemplares de museo.",
+   "show": [
+    [
+     "Descubierto en",
+     "W"
+    ],
+    [
+     "2020",
+     "P",
+     "box"
+    ]
+   ],
+   "emoji": [
+    "🏛️"
+   ],
+   "masc": null,
+   "meme": "pensando_mono",
+   "sfx": "huh_hombre",
+   "vol": 0.5
+  },
+  {
+   "say": "Un dato… cada día.",
+   "show": [
+    [
+     "Un dato…",
+     "W"
+    ],
+    [
+     "CADA DÍA",
+     "Y",
+     "slam"
+    ]
+   ],
+   "emoji": [
+    "🧠"
+   ],
+   "masc": "risa",
+   "meme": null,
+   "sfx": "tada",
+   "vol": 0.45
+  }
+ ],
+ "caption": "El ornitorrinco brilla bajo luz ultravioleta 🦆💡 Su pelaje marrón se ve verde azulado. Lo descubrieron en 2020 revisando ejemplares de museo. ¿Lo sabías? 👇 Síguenos para un dato curioso cada día.",
+ "tags": [
+  "datoscuriosos",
+  "sabiasque",
+  "animales",
+  "ornitorrinco",
+  "ciencia",
+  "aprendeentiktok"
+ ],
+ "yt_title": "El ornitorrinco BRILLA en la oscuridad 🦆 #shorts",
+ "sources": "Anich et al., Mammalia (2020)"
+}

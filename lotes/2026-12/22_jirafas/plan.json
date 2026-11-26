@@ -1,0 +1,107 @@
+{
+ "n": 22,
+ "slug": "jirafas",
+ "date": "2026-12-11",
+ "script": [
+  {
+   "say": "Las jirafas duermen menos de dos horas al día.",
+   "show": [
+    [
+     "Las jirafas duermen",
+     "W"
+    ],
+    [
+     "MENOS DE 2 HORAS",
+     "Y",
+     "box"
+    ]
+   ],
+   "emoji": [
+    "🦒",
+    "😴"
+   ],
+   "masc": "shock",
+   "meme": null,
+   "sfx": "vine_boom",
+   "vol": 0.55
+  },
+  {
+   "say": "Y no de corrido: en siestas de pocos minutos, muchas veces de pie.",
+   "show": [
+    [
+     "Siestas de",
+     "W"
+    ],
+    [
+     "POCOS MINUTOS",
+     "C",
+     "slam"
+    ],
+    [
+     "y de pie",
+     "W"
+    ]
+   ],
+   "emoji": [
+    "⏱️"
+   ],
+   "masc": "dormido",
+   "meme": null,
+   "sfx": "ronquido",
+   "vol": 0.5
+  },
+  {
+   "say": "En la sabana, dormir mucho rato las haría presa fácil.",
+   "show": [
+    [
+     "Dormir mucho =",
+     "W"
+    ],
+    [
+     "PRESA FÁCIL",
+     "P",
+     "box"
+    ]
+   ],
+   "emoji": [
+    "🦁"
+   ],
+   "masc": null,
+   "meme": "gato_intenso",
+   "sfx": "suspenso",
+   "vol": 0.45
+  },
+  {
+   "say": "Un dato… cada día.",
+   "show": [
+    [
+     "Un dato…",
+     "W"
+    ],
+    [
+     "CADA DÍA",
+     "Y",
+     "slam"
+    ]
+   ],
+   "emoji": [
+    "🧠"
+   ],
+   "masc": "risa",
+   "meme": null,
+   "sfx": "tada",
+   "vol": 0.45
+  }
+ ],
+ "caption": "Las jirafas salvajes duermen menos de 2 horas al día 🦒😴 Y lo hacen en siestas de pocos minutos, muchas veces de pie, para no ser presa fácil. ¿Lo sabías? 👇 Síguenos para un dato curioso cada día.",
+ "tags": [
+  "datoscuriosos",
+  "sabiasque",
+  "animales",
+  "jirafas",
+  "naturaleza",
+  "aprendeentiktok"
+ ],
+ "yt_title": "Las jirafas duermen MENOS de 2 horas al día 🦒 #shorts",
+ "sources": "Frontiers for Young Minds (2023); San Diego Zoo"
+}

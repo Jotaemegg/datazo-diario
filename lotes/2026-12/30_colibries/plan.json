@@ -1,0 +1,103 @@
+{
+ "n": 30,
+ "slug": "colibries",
+ "date": "2026-12-19",
+ "script": [
+  {
+   "say": "Los colibríes pueden volar hacia atrás.",
+   "show": [
+    [
+     "Los colibríes vuelan",
+     "W"
+    ],
+    [
+     "HACIA ATRÁS",
+     "Y",
+     "box"
+    ]
+   ],
+   "emoji": [
+    "🐦",
+    "⏪"
+   ],
+   "masc": "shock",
+   "meme": null,
+   "sfx": "anime_wow",
+   "vol": 0.5
+  },
+  {
+   "say": "Baten las alas decenas de veces por segundo, en forma de ocho.",
+   "show": [
+    [
+     "Alas en forma de",
+     "W"
+    ],
+    [
+     "OCHO",
+     "C",
+     "slam"
+    ]
+   ],
+   "emoji": [
+    "♾️"
+   ],
+   "masc": "pensando",
+   "meme": null,
+   "sfx": "riser",
+   "vol": 0.4
+  },
+  {
+   "say": "Así pueden quedarse quietos en el aire, como un helicóptero.",
+   "show": [
+    [
+     "Quietos en el aire",
+     "W"
+    ],
+    [
+     "COMO HELICÓPTERO",
+     "P",
+     "box"
+    ]
+   ],
+   "emoji": [
+    "🚁"
+   ],
+   "masc": null,
+   "meme": "sorprendido_mono",
+   "sfx": "gasp",
+   "vol": 0.55
+  },
+  {
+   "say": "Un dato… cada día.",
+   "show": [
+    [
+     "Un dato…",
+     "W"
+    ],
+    [
+     "CADA DÍA",
+     "Y",
+     "slam"
+    ]
+   ],
+   "emoji": [
+    "🧠"
+   ],
+   "masc": "feliz",
+   "meme": null,
+   "sfx": "tada",
+   "vol": 0.45
+  }
+ ],
+ "caption": "Los colibríes pueden volar hacia atrás 🐦⏪ Baten las alas decenas de veces por segundo en forma de ocho, y así se quedan quietos en el aire como un helicóptero. ¿Lo sabías? 👇 Síguenos para un dato curioso cada día.",
+ "tags": [
+  "datoscuriosos",
+  "sabiasque",
+  "aves",
+  "colibri",
+  "animales",
+  "aprendeentiktok"
+ ],
+ "yt_title": "Los colibríes vuelan HACIA ATRÁS 🐦 #shorts",
+ "sources": "Smithsonian's National Zoo; Audubon"
+}

@@ -1,0 +1,107 @@
+{
+ "n": 31,
+ "slug": "tardigrados",
+ "date": "2026-12-20",
+ "script": [
+  {
+   "say": "Hay un animal que sobrevivió al vacío del espacio.",
+   "show": [
+    [
+     "Un animal sobrevivió",
+     "W"
+    ],
+    [
+     "AL ESPACIO",
+     "Y",
+     "box"
+    ]
+   ],
+   "emoji": [
+    "🐻",
+    "🚀"
+   ],
+   "masc": "shock",
+   "meme": null,
+   "sfx": "boom_dramatico",
+   "vol": 0.55
+  },
+  {
+   "say": "El tardígrado, u oso de agua, mide menos de un milímetro.",
+   "show": [
+    [
+     "El",
+     "W"
+    ],
+    [
+     "OSO DE AGUA",
+     "C",
+     "slam"
+    ],
+    [
+     "menos de 1 mm",
+     "W"
+    ]
+   ],
+   "emoji": [
+    "🔬"
+   ],
+   "masc": "pensando",
+   "meme": null,
+   "sfx": "pop",
+   "vol": 0.6
+  },
+  {
+   "say": "En dos mil siete viajaron fuera de un satélite… y muchos volvieron vivos.",
+   "show": [
+    [
+     "Volvieron",
+     "W"
+    ],
+    [
+     "VIVOS",
+     "P",
+     "box"
+    ]
+   ],
+   "emoji": [
+    "🛰️"
+   ],
+   "masc": null,
+   "meme": "shock_gato",
+   "sfx": "gasp",
+   "vol": 0.55
+  },
+  {
+   "say": "Un dato… cada día.",
+   "show": [
+    [
+     "Un dato…",
+     "W"
+    ],
+    [
+     "CADA DÍA",
+     "Y",
+     "slam"
+    ]
+   ],
+   "emoji": [
+    "🧠"
+   ],
+   "masc": "eureka",
+   "meme": null,
+   "sfx": "tada",
+   "vol": 0.45
+  }
+ ],
+ "caption": "Hay un animal que sobrevivió al vacío del espacio 🚀 El tardígrado (oso de agua) mide menos de 1 mm. En 2007 viajaron fuera de un satélite y muchos volvieron vivos. ¿Lo sabías? 👇 Síguenos para un dato curioso cada día.",
+ "tags": [
+  "datoscuriosos",
+  "sabiasque",
+  "ciencia",
+  "espacio",
+  "tardigrado",
+  "aprendeentiktok"
+ ],
+ "yt_title": "Este animal SOBREVIVIÓ al espacio 🚀 #shorts",
+ "sources": "Jönsson et al., Current Biology (2008); misión FOTON-M3"
+}

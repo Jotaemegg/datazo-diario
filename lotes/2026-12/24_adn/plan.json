@@ -1,0 +1,115 @@
+{
+ "n": 24,
+ "slug": "adn",
+ "date": "2026-12-13",
+ "script": [
+  {
+   "say": "El ADN de tu cuerpo, estirado, iría al Sol y volvería cientos de veces.",
+   "show": [
+    [
+     "Tu ADN estirado iría",
+     "W"
+    ],
+    [
+     "AL SOL",
+     "Y",
+     "box"
+    ],
+    [
+     "y volvería",
+     "W"
+    ]
+   ],
+   "emoji": [
+    "🧬",
+    "☀️"
+   ],
+   "masc": "shock",
+   "meme": null,
+   "sfx": "boom_dramatico",
+   "vol": 0.55
+  },
+  {
+   "say": "Cada célula guarda unos dos metros de ADN enrollado.",
+   "show": [
+    [
+     "Cada célula:",
+     "W"
+    ],
+    [
+     "2 METROS",
+     "C",
+     "slam"
+    ],
+    [
+     "de ADN",
+     "W"
+    ]
+   ],
+   "emoji": [
+    "📏"
+   ],
+   "masc": "pensando",
+   "meme": null,
+   "sfx": "riser",
+   "vol": 0.4
+  },
+  {
+   "say": "Y tienes billones de células: el total suma miles de millones de kilómetros.",
+   "show": [
+    [
+     "Total:",
+     "W"
+    ],
+    [
+     "MILES DE MILLONES",
+     "P",
+     "box"
+    ],
+    [
+     "de kilómetros",
+     "W"
+    ]
+   ],
+   "emoji": [
+    "🤯"
+   ],
+   "masc": null,
+   "meme": "shock_gato",
+   "sfx": "gasp",
+   "vol": 0.55
+  },
+  {
+   "say": "Un dato… cada día.",
+   "show": [
+    [
+     "Un dato…",
+     "W"
+    ],
+    [
+     "CADA DÍA",
+     "Y",
+     "slam"
+    ]
+   ],
+   "emoji": [
+    "🧠"
+   ],
+   "masc": "feliz",
+   "meme": null,
+   "sfx": "tada",
+   "vol": 0.45
+  }
+ ],
+ "caption": "El ADN de tu cuerpo, estirado, iría al Sol y volvería cientos de veces 🧬☀️ Cada célula guarda unos 2 metros, y tienes billones de células. ¿Lo sabías? 👇 Síguenos para un dato curioso cada día.",
+ "tags": [
+  "datoscuriosos",
+  "sabiasque",
+  "ciencia",
+  "cuerpohumano",
+  "adn",
+  "aprendeentiktok"
+ ],
+ "yt_title": "Tu ADN llegaría AL SOL y volvería 🧬 #shorts",
+ "sources": "NIH (NIGMS); McGraw Hill Encyclopedia of Science"
+}

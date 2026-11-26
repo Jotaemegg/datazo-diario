@@ -1,0 +1,103 @@
+{
+ "n": 33,
+ "slug": "avestruz",
+ "date": "2026-12-22",
+ "script": [
+  {
+   "say": "El ojo del avestruz es más grande que su cerebro.",
+   "show": [
+    [
+     "Su ojo es más grande",
+     "W"
+    ],
+    [
+     "QUE SU CEREBRO",
+     "Y",
+     "box"
+    ]
+   ],
+   "emoji": [
+    "👁️",
+    "🧠"
+   ],
+   "masc": "shock",
+   "meme": null,
+   "sfx": "vine_boom",
+   "vol": 0.55
+  },
+  {
+   "say": "Mide unos cinco centímetros: el ojo más grande de cualquier animal terrestre.",
+   "show": [
+    [
+     "El ojo más grande",
+     "W"
+    ],
+    [
+     "EN TIERRA",
+     "C",
+     "slam"
+    ]
+   ],
+   "emoji": [
+    "🦤"
+   ],
+   "masc": "pensando",
+   "meme": null,
+   "sfx": "camara",
+   "vol": 0.5
+  },
+  {
+   "say": "Así detecta depredadores a kilómetros de distancia.",
+   "show": [
+    [
+     "Ve a",
+     "W"
+    ],
+    [
+     "KILÓMETROS",
+     "P",
+     "box"
+    ]
+   ],
+   "emoji": [
+    "🔭"
+   ],
+   "masc": null,
+   "meme": "gato_intenso",
+   "sfx": "suspenso",
+   "vol": 0.45
+  },
+  {
+   "say": "Un dato… cada día.",
+   "show": [
+    [
+     "Un dato…",
+     "W"
+    ],
+    [
+     "CADA DÍA",
+     "Y",
+     "slam"
+    ]
+   ],
+   "emoji": [
+    "🧠"
+   ],
+   "masc": "risa",
+   "meme": null,
+   "sfx": "tada",
+   "vol": 0.45
+  }
+ ],
+ "caption": "El ojo del avestruz es más grande que su cerebro 👁️ Mide unos 5 cm, el más grande de cualquier animal terrestre, y le permite ver depredadores a kilómetros. ¿Lo sabías? 👇 Síguenos para un dato curioso cada día.",
+ "tags": [
+  "datoscuriosos",
+  "sabiasque",
+  "animales",
+  "aves",
+  "avestruz",
+  "aprendeentiktok"
+ ],
+ "yt_title": "Su OJO es más grande que su CEREBRO 👁️ #shorts",
+ "sources": "San Diego Zoo; Encyclopaedia Britannica"
+}

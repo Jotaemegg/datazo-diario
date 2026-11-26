@@ -1,0 +1,103 @@
+{
+ "n": 25,
+ "slug": "hormigas",
+ "date": "2026-12-14",
+ "script": [
+  {
+   "say": "Las hormigas no tienen pulmones.",
+   "show": [
+    [
+     "Las hormigas",
+     "W"
+    ],
+    [
+     "NO TIENEN PULMONES",
+     "Y",
+     "box"
+    ]
+   ],
+   "emoji": [
+    "🐜",
+    "🫁"
+   ],
+   "masc": "shock",
+   "meme": null,
+   "sfx": "vine_boom",
+   "vol": 0.55
+  },
+  {
+   "say": "Respiran por agujeritos a los lados del cuerpo, llamados espiráculos.",
+   "show": [
+    [
+     "Respiran por",
+     "W"
+    ],
+    [
+     "AGUJERITOS",
+     "C",
+     "slam"
+    ]
+   ],
+   "emoji": [
+    "🕳️"
+   ],
+   "masc": "sospecha",
+   "meme": null,
+   "sfx": "huh_gato",
+   "vol": 0.7
+  },
+  {
+   "say": "De ahí, unos tubos llevan el aire directo a cada parte de su cuerpo.",
+   "show": [
+    [
+     "Tubos que llevan",
+     "W"
+    ],
+    [
+     "AIRE DIRECTO",
+     "P",
+     "box"
+    ]
+   ],
+   "emoji": [
+    "💨"
+   ],
+   "masc": null,
+   "meme": "hamster_sorprendido",
+   "sfx": "silbato_slide",
+   "vol": 0.5
+  },
+  {
+   "say": "Un dato… cada día.",
+   "show": [
+    [
+     "Un dato…",
+     "W"
+    ],
+    [
+     "CADA DÍA",
+     "Y",
+     "slam"
+    ]
+   ],
+   "emoji": [
+    "🧠"
+   ],
+   "masc": "eureka",
+   "meme": null,
+   "sfx": "tada",
+   "vol": 0.45
+  }
+ ],
+ "caption": "Las hormigas no tienen pulmones 🐜 Respiran por agujeritos a los lados del cuerpo (espiráculos) y unos tubos llevan el aire directo a cada parte. ¿Lo sabías? 👇 Síguenos para un dato curioso cada día.",
+ "tags": [
+  "datoscuriosos",
+  "sabiasque",
+  "animales",
+  "hormigas",
+  "insectos",
+  "aprendeentiktok"
+ ],
+ "yt_title": "Las hormigas NO tienen pulmones 🐜 #shorts",
+ "sources": "Smithsonian (Insect Zoo); Ask a Biologist (ASU)"
+}

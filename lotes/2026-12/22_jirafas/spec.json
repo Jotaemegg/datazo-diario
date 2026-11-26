@@ -1,0 +1,287 @@
+{
+ "tag": "DATO CURIOSO",
+ "voice": "voz.mp3",
+ "sfx": [
+  {
+   "name": "vine_boom",
+   "t": 0.95,
+   "vol": 0.55
+  },
+  {
+   "name": "ronquido",
+   "t": 4.02,
+   "vol": 0.5
+  },
+  {
+   "name": "suspenso",
+   "t": 9.27,
+   "vol": 0.45
+  },
+  {
+   "name": "tada",
+   "t": 12.67,
+   "vol": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "dur": 2.96,
+   "elements": [
+    {
+     "type": "words",
+     "y": 560,
+     "lines": [
+      [
+       [
+        "Las",
+        84,
+        "W",
+        0.05
+       ],
+       [
+        "jirafas",
+        84,
+        "W",
+        0.13
+       ],
+       [
+        "duermen",
+        84,
+        "W",
+        0.21
+       ]
+      ],
+      [
+       [
+        "MENOS DE 2 HORAS",
+        96,
+        "Y",
+        0.95,
+        "box"
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "emoji",
+     "char": "🦒",
+     "x": 340,
+     "y": 1030,
+     "size": 200,
+     "t": 0.25,
+     "anim": "float"
+    },
+    {
+     "type": "emoji",
+     "char": "😴",
+     "x": 740,
+     "y": 1030,
+     "size": 200,
+     "t": 0.4,
+     "anim": "bounce"
+    },
+    {
+     "type": "mascota",
+     "tag": "shock",
+     "x": 540,
+     "y": 1420,
+     "size": 470,
+     "t": 0.6,
+     "anim": "shake"
+    }
+   ],
+   "punch": [
+    0.95
+   ],
+   "cover_until": 2.96
+  },
+  {
+   "dur": 4.84,
+   "elements": [
+    {
+     "type": "words",
+     "y": 560,
+     "lines": [
+      [
+       [
+        "Siestas",
+        84,
+        "W",
+        0.05
+       ],
+       [
+        "de",
+        84,
+        "W",
+        0.13
+       ]
+      ],
+      [
+       [
+        "POCOS MINUTOS",
+        96,
+        "C",
+        1.06,
+        "slam"
+       ]
+      ],
+      [
+       [
+        "y",
+        84,
+        "W",
+        2.06
+       ],
+       [
+        "de",
+        84,
+        "W",
+        2.14
+       ],
+       [
+        "pie",
+        84,
+        "W",
+        2.22
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "emoji",
+     "char": "⏱️",
+     "x": 540,
+     "y": 1030,
+     "size": 200,
+     "t": 0.25,
+     "anim": "bounce"
+    },
+    {
+     "type": "mascota",
+     "tag": "dormido",
+     "x": 540,
+     "y": 1420,
+     "size": 470,
+     "t": 0.6,
+     "anim": "bob"
+    }
+   ]
+  },
+  {
+   "dur": 4.56,
+   "elements": [
+    {
+     "type": "words",
+     "y": 560,
+     "lines": [
+      [
+       [
+        "Dormir",
+        84,
+        "W",
+        0.05
+       ],
+       [
+        "mucho",
+        84,
+        "W",
+        0.13
+       ],
+       [
+        "=",
+        84,
+        "W",
+        0.21
+       ]
+      ],
+      [
+       [
+        "PRESA FÁCIL",
+        112,
+        "P",
+        1.47,
+        "box"
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "meme",
+     "tag": "gato_intenso",
+     "x": 540,
+     "y": 1180,
+     "size": 430,
+     "t": 1.47,
+     "rot": 4
+    },
+    {
+     "type": "emoji",
+     "char": "🦁",
+     "x": 540,
+     "y": 1450,
+     "size": 200,
+     "t": 0.25,
+     "anim": "pulse"
+    }
+   ]
+  },
+  {
+   "dur": 1.89,
+   "elements": [
+    {
+     "type": "words",
+     "y": 560,
+     "lines": [
+      [
+       [
+        "Un",
+        84,
+        "W",
+        0.05
+       ],
+       [
+        "dato…",
+        84,
+        "W",
+        0.13
+       ]
+      ],
+      [
+       [
+        "CADA DÍA",
+        130,
+        "Y",
+        0.31,
+        "slam"
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "emoji",
+     "char": "🧠",
+     "x": 540,
+     "y": 1030,
+     "size": 200,
+     "t": 0.25,
+     "anim": "wiggle"
+    },
+    {
+     "type": "mascota",
+     "tag": "risa",
+     "x": 540,
+     "y": 1420,
+     "size": 470,
+     "t": 0.31,
+     "anim": "bob"
+    },
+    {
+     "type": "confetti",
+     "x": 540,
+     "y": 700,
+     "t": 0.4
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "n": 34,
+ "slug": "osopolar",
+ "date": "2026-12-23",
+ "script": [
+  {
+   "say": "Los osos polares tienen la piel negra.",
+   "show": [
+    [
+     "Los osos polares tienen",
+     "W"
+    ],
+    [
+     "PIEL NEGRA",
+     "Y",
+     "box"
+    ]
+   ],
+   "emoji": [
+    "🐻‍❄️",
+    "⚫"
+   ],
+   "masc": "shock",
+   "meme": null,
+   "sfx": "vine_boom",
+   "vol": 0.55
+  },
+  {
+   "say": "Y su pelo no es blanco: es transparente y hueco.",
+   "show": [
+    [
+     "Su pelo es",
+     "W"
+    ],
+    [
+     "TRANSPARENTE",
+     "C",
+     "slam"
+    ]
+   ],
+   "emoji": [
+    "🧊"
+   ],
+   "masc": "sospecha",
+   "meme": null,
+   "sfx": "huh_gato",
+   "vol": 0.7
+  },
+  {
+   "say": "Se ve blanco porque refleja la luz, igual que la nieve.",
+   "show": [
+    [
+     "Se ve blanco por",
+     "W"
+    ],
+    [
+     "LA LUZ",
+     "P",
+     "box"
+    ]
+   ],
+   "emoji": [
+    "❄️"
+   ],
+   "masc": null,
+   "meme": "buho_ojos",
+   "sfx": "gasp",
+   "vol": 0.55
+  },
+  {
+   "say": "Un dato… cada día.",
+   "show": [
+    [
+     "Un dato…",
+     "W"
+    ],
+    [
+     "CADA DÍA",
+     "Y",
+     "slam"
+    ]
+   ],
+   "emoji": [
+    "🧠"
+   ],
+   "masc": "feliz",
+   "meme": null,
+   "sfx": "tada",
+   "vol": 0.45
+  }
+ ],
+ "caption": "Los osos polares tienen la piel negra 🐻‍❄️ Y su pelo no es blanco: es transparente y hueco. Se ve blanco porque refleja la luz, igual que la nieve. ¿Lo sabías? 👇 Síguenos para un dato curioso cada día.",
+ "tags": [
+  "datoscuriosos",
+  "sabiasque",
+  "animales",
+  "osopolar",
+  "naturaleza",
+  "aprendeentiktok"
+ ],
+ "yt_title": "Los osos polares tienen la piel NEGRA 🐻‍❄️ #shorts",
+ "sources": "Polar Bears International; National Geographic"
+}

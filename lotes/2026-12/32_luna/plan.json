@@ -1,0 +1,112 @@
+{
+ "n": 32,
+ "slug": "luna",
+ "date": "2026-12-21",
+ "script": [
+  {
+   "say": "La Luna se aleja de la Tierra cada año.",
+   "show": [
+    [
+     "La Luna se",
+     "W"
+    ],
+    [
+     "ALEJA",
+     "Y",
+     "box"
+    ],
+    [
+     "cada año",
+     "W"
+    ]
+   ],
+   "emoji": [
+    "🌙",
+    "🌍"
+   ],
+   "masc": "shock",
+   "meme": null,
+   "sfx": "vine_boom",
+   "vol": 0.55
+  },
+  {
+   "say": "Unos tres coma ocho centímetros: más o menos lo que crecen tus uñas.",
+   "show": [
+    [
+     "Unos",
+     "W"
+    ],
+    [
+     "3,8 CM",
+     "C",
+     "slam"
+    ],
+    [
+     "al año",
+     "W"
+    ]
+   ],
+   "emoji": [
+    "💅"
+   ],
+   "masc": "pensando",
+   "meme": null,
+   "sfx": "reloj_tictac",
+   "vol": 0.4
+  },
+  {
+   "say": "Lo medimos con láseres que rebotan en espejos dejados por el Apolo.",
+   "show": [
+    [
+     "Láser +",
+     "W"
+    ],
+    [
+     "ESPEJOS DEL APOLO",
+     "P",
+     "box"
+    ]
+   ],
+   "emoji": [
+    "🔦",
+    "🪞"
+   ],
+   "masc": null,
+   "meme": "buho_ojos",
+   "sfx": "anime_wow",
+   "vol": 0.5
+  },
+  {
+   "say": "Un dato… cada día.",
+   "show": [
+    [
+     "Un dato…",
+     "W"
+    ],
+    [
+     "CADA DÍA",
+     "Y",
+     "slam"
+    ]
+   ],
+   "emoji": [
+    "🧠"
+   ],
+   "masc": "feliz",
+   "meme": null,
+   "sfx": "tada",
+   "vol": 0.45
+  }
+ ],
+ "caption": "La Luna se aleja de la Tierra unos 3,8 cm cada año 🌙 Más o menos lo que crecen tus uñas. Se mide con láseres que rebotan en espejos que dejaron las misiones Apolo. ¿Lo sabías? 👇 Síguenos para un dato curioso cada día.",
+ "tags": [
+  "datoscuriosos",
+  "sabiasque",
+  "espacio",
+  "luna",
+  "ciencia",
+  "aprendeentiktok"
+ ],
+ "yt_title": "La Luna se ALEJA de la Tierra cada año 🌙 #shorts",
+ "sources": "NASA; Lunar Laser Ranging"
+}

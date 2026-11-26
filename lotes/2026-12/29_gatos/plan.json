@@ -1,0 +1,104 @@
+{
+ "n": 29,
+ "slug": "gatos",
+ "date": "2026-12-18",
+ "script": [
+  {
+   "say": "Los gatos no pueden sentir el sabor dulce.",
+   "show": [
+    [
+     "Los gatos no sienten",
+     "W"
+    ],
+    [
+     "LO DULCE",
+     "Y",
+     "box"
+    ]
+   ],
+   "emoji": [
+    "🐱",
+    "🍬"
+   ],
+   "masc": "shock",
+   "meme": null,
+   "sfx": "vine_boom",
+   "vol": 0.55
+  },
+  {
+   "say": "Les falta el receptor que detecta el azúcar: su gen no funciona.",
+   "show": [
+    [
+     "Su gen del dulce",
+     "W"
+    ],
+    [
+     "NO FUNCIONA",
+     "C",
+     "slam"
+    ]
+   ],
+   "emoji": [
+    "🧬",
+    "❌"
+   ],
+   "masc": "pensando",
+   "meme": null,
+   "sfx": "error_buzzer",
+   "vol": 0.45
+  },
+  {
+   "say": "Como son carnívoros puros, nunca lo necesitaron.",
+   "show": [
+    [
+     "Carnívoros",
+     "W"
+    ],
+    [
+     "PUROS",
+     "P",
+     "box"
+    ]
+   ],
+   "emoji": [
+    "🥩"
+   ],
+   "masc": null,
+   "meme": "mirada_seria_gato",
+   "sfx": "huh_gato",
+   "vol": 0.7
+  },
+  {
+   "say": "Un dato… cada día.",
+   "show": [
+    [
+     "Un dato…",
+     "W"
+    ],
+    [
+     "CADA DÍA",
+     "Y",
+     "slam"
+    ]
+   ],
+   "emoji": [
+    "🧠"
+   ],
+   "masc": "risa",
+   "meme": null,
+   "sfx": "tada",
+   "vol": 0.45
+  }
+ ],
+ "caption": "Los gatos no pueden sentir el sabor dulce 🐱🍬 Les falta el receptor que detecta el azúcar porque su gen no funciona. Como son carnívoros puros, nunca lo necesitaron. ¿Lo sabías? 👇 Síguenos para un dato curioso cada día.",
+ "tags": [
+  "datoscuriosos",
+  "sabiasque",
+  "gatos",
+  "animales",
+  "ciencia",
+  "aprendeentiktok"
+ ],
+ "yt_title": "Los gatos NO sienten lo dulce 🐱 #shorts",
+ "sources": "Li et al., PLoS Genetics (2005); Monell Chemical Senses Center"
+}

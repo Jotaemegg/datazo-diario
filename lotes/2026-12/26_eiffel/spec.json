@@ -1,0 +1,296 @@
+{
+ "tag": "DATO CURIOSO",
+ "voice": "voz.mp3",
+ "sfx": [
+  {
+   "name": "vine_boom",
+   "t": 0.94,
+   "vol": 0.55
+  },
+  {
+   "name": "riser",
+   "t": 4.28,
+   "vol": 0.4
+  },
+  {
+   "name": "huh_pregunta",
+   "t": 8.34,
+   "vol": 0.6
+  },
+  {
+   "name": "tada",
+   "t": 13.08,
+   "vol": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "dur": 2.94,
+   "elements": [
+    {
+     "type": "words",
+     "y": 560,
+     "lines": [
+      [
+       [
+        "La",
+        84,
+        "W",
+        0.05
+       ],
+       [
+        "Torre",
+        84,
+        "W",
+        0.13
+       ],
+       [
+        "Eiffel",
+        84,
+        "W",
+        0.21
+       ]
+      ],
+      [
+       [
+        "CAMBIA DE TAMAÑO",
+        96,
+        "Y",
+        0.94,
+        "box"
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "emoji",
+     "char": "🇫🇷",
+     "x": 340,
+     "y": 1030,
+     "size": 200,
+     "t": 0.25,
+     "anim": "float"
+    },
+    {
+     "type": "emoji",
+     "char": "📏",
+     "x": 740,
+     "y": 1030,
+     "size": 200,
+     "t": 0.4,
+     "anim": "bounce"
+    },
+    {
+     "type": "mascota",
+     "tag": "shock",
+     "x": 540,
+     "y": 1420,
+     "size": 470,
+     "t": 0.6,
+     "anim": "shake"
+    }
+   ],
+   "punch": [
+    0.94
+   ],
+   "cover_until": 2.94
+  },
+  {
+   "dur": 4.17,
+   "elements": [
+    {
+     "type": "words",
+     "y": 560,
+     "lines": [
+      [
+       [
+        "En",
+        84,
+        "W",
+        0.05
+       ],
+       [
+        "verano",
+        84,
+        "W",
+        0.13
+       ],
+       [
+        "se",
+        84,
+        "W",
+        0.21
+       ]
+      ],
+      [
+       [
+        "ESTIRA",
+        130,
+        "C",
+        1.34,
+        "slam"
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "emoji",
+     "char": "☀️",
+     "x": 340,
+     "y": 1030,
+     "size": 200,
+     "t": 0.25,
+     "anim": "bounce"
+    },
+    {
+     "type": "emoji",
+     "char": "🔥",
+     "x": 740,
+     "y": 1030,
+     "size": 200,
+     "t": 0.4,
+     "anim": "pulse"
+    },
+    {
+     "type": "mascota",
+     "tag": "pensando",
+     "x": 540,
+     "y": 1420,
+     "size": 470,
+     "t": 0.6,
+     "anim": "bob"
+    }
+   ]
+  },
+  {
+   "dur": 5.66,
+   "elements": [
+    {
+     "type": "words",
+     "y": 560,
+     "lines": [
+      [
+       [
+        "Hasta",
+        84,
+        "W",
+        0.05
+       ],
+       [
+        "se",
+        84,
+        "W",
+        0.13
+       ]
+      ],
+      [
+       [
+        "INCLINA",
+        130,
+        "P",
+        1.23,
+        "box"
+       ]
+      ],
+      [
+       [
+        "lejos",
+        84,
+        "W",
+        2.42
+       ],
+       [
+        "del",
+        84,
+        "W",
+        2.5
+       ],
+       [
+        "sol",
+        84,
+        "W",
+        2.58
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "meme",
+     "tag": "cabra_juzgando",
+     "x": 540,
+     "y": 1180,
+     "size": 430,
+     "t": 1.23,
+     "rot": 4
+    },
+    {
+     "type": "emoji",
+     "char": "↗️",
+     "x": 540,
+     "y": 1450,
+     "size": 200,
+     "t": 0.25,
+     "anim": "pulse"
+    }
+   ]
+  },
+  {
+   "dur": 1.89,
+   "elements": [
+    {
+     "type": "words",
+     "y": 560,
+     "lines": [
+      [
+       [
+        "Un",
+        84,
+        "W",
+        0.05
+       ],
+       [
+        "dato…",
+        84,
+        "W",
+        0.13
+       ]
+      ],
+      [
+       [
+        "CADA DÍA",
+        130,
+        "Y",
+        0.31,
+        "slam"
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "emoji",
+     "char": "🧠",
+     "x": 540,
+     "y": 1030,
+     "size": 200,
+     "t": 0.25,
+     "anim": "wiggle"
+    },
+    {
+     "type": "mascota",
+     "tag": "risa",
+     "x": 540,
+     "y": 1420,
+     "size": 470,
+     "t": 0.31,
+     "anim": "bob"
+    },
+    {
+     "type": "confetti",
+     "x": 540,
+     "y": 700,
+     "t": 0.4
+    }
+   ]
+  }
+ ]
+}

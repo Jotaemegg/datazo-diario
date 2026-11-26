@@ -1,0 +1,276 @@
+{
+ "tag": "DATO CURIOSO",
+ "voice": "voz.mp3",
+ "sfx": [
+  {
+   "name": "anime_wow",
+   "t": 0.93,
+   "vol": 0.5
+  },
+  {
+   "name": "ding",
+   "t": 4.28,
+   "vol": 0.55
+  },
+  {
+   "name": "huh_hombre",
+   "t": 8.65,
+   "vol": 0.5
+  },
+  {
+   "name": "tada",
+   "t": 12.03,
+   "vol": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "dur": 2.9,
+   "elements": [
+    {
+     "type": "words",
+     "y": 560,
+     "lines": [
+      [
+       [
+        "El",
+        84,
+        "W",
+        0.05
+       ],
+       [
+        "ajolote",
+        84,
+        "W",
+        0.13
+       ],
+       [
+        "regenera",
+        84,
+        "W",
+        0.21
+       ]
+      ],
+      [
+       [
+        "SU CEREBRO",
+        112,
+        "Y",
+        0.93,
+        "box"
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "emoji",
+     "char": "🦎",
+     "x": 340,
+     "y": 1030,
+     "size": 200,
+     "t": 0.25,
+     "anim": "float"
+    },
+    {
+     "type": "emoji",
+     "char": "🧠",
+     "x": 740,
+     "y": 1030,
+     "size": 200,
+     "t": 0.4,
+     "anim": "bounce"
+    },
+    {
+     "type": "mascota",
+     "tag": "shock",
+     "x": 540,
+     "y": 1420,
+     "size": 470,
+     "t": 0.6,
+     "anim": "shake"
+    }
+   ],
+   "punch": [
+    0.93
+   ],
+   "cover_until": 2.9
+  },
+  {
+   "dur": 4.29,
+   "elements": [
+    {
+     "type": "words",
+     "y": 560,
+     "lines": [
+      [
+       [
+        "Patas,",
+        84,
+        "W",
+        0.05
+       ],
+       [
+        "médula",
+        84,
+        "W",
+        0.13
+       ],
+       [
+        "y",
+        84,
+        "W",
+        0.21
+       ]
+      ],
+      [
+       [
+        "CORAZÓN",
+        130,
+        "P",
+        1.38,
+        "slam"
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "emoji",
+     "char": "❤️",
+     "x": 340,
+     "y": 1030,
+     "size": 200,
+     "t": 0.25,
+     "anim": "bounce"
+    },
+    {
+     "type": "emoji",
+     "char": "🦵",
+     "x": 740,
+     "y": 1030,
+     "size": 200,
+     "t": 0.4,
+     "anim": "pulse"
+    },
+    {
+     "type": "mascota",
+     "tag": "eureka",
+     "x": 540,
+     "y": 1420,
+     "size": 470,
+     "t": 0.6,
+     "anim": "bob"
+    }
+   ]
+  },
+  {
+   "dur": 4.53,
+   "elements": [
+    {
+     "type": "words",
+     "y": 560,
+     "lines": [
+      [
+       [
+        "Lo",
+        84,
+        "W",
+        0.05
+       ],
+       [
+        "estudian",
+        84,
+        "W",
+        0.13
+       ]
+      ],
+      [
+       [
+        "CIENTÍFICOS",
+        112,
+        "C",
+        1.46,
+        "box"
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "meme",
+     "tag": "pensando_mono",
+     "x": 540,
+     "y": 1180,
+     "size": 430,
+     "t": 1.46,
+     "rot": 4
+    },
+    {
+     "type": "emoji",
+     "char": "🔬",
+     "x": 540,
+     "y": 1450,
+     "size": 200,
+     "t": 0.25,
+     "anim": "pulse"
+    }
+   ]
+  },
+  {
+   "dur": 1.9,
+   "elements": [
+    {
+     "type": "words",
+     "y": 560,
+     "lines": [
+      [
+       [
+        "Un",
+        84,
+        "W",
+        0.05
+       ],
+       [
+        "dato…",
+        84,
+        "W",
+        0.13
+       ]
+      ],
+      [
+       [
+        "CADA DÍA",
+        130,
+        "Y",
+        0.31,
+        "slam"
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "emoji",
+     "char": "🧠",
+     "x": 540,
+     "y": 1030,
+     "size": 200,
+     "t": 0.25,
+     "anim": "wiggle"
+    },
+    {
+     "type": "mascota",
+     "tag": "feliz",
+     "x": 540,
+     "y": 1420,
+     "size": 470,
+     "t": 0.31,
+     "anim": "bob"
+    },
+    {
+     "type": "confetti",
+     "x": 540,
+     "y": 700,
+     "t": 0.4
+    }
+   ]
+  }
+ ]
+}

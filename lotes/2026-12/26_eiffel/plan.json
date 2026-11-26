@@ -1,0 +1,108 @@
+{
+ "n": 26,
+ "slug": "eiffel",
+ "date": "2026-12-13",
+ "script": [
+  {
+   "say": "La Torre Eiffel no mide lo mismo todo el año.",
+   "show": [
+    [
+     "La Torre Eiffel",
+     "W"
+    ],
+    [
+     "CAMBIA DE TAMAÑO",
+     "Y",
+     "box"
+    ]
+   ],
+   "emoji": [
+    "🇫🇷",
+    "📏"
+   ],
+   "masc": "shock",
+   "meme": null,
+   "sfx": "vine_boom",
+   "vol": 0.55
+  },
+  {
+   "say": "Con el calor del verano, su hierro se dilata y la torre se estira.",
+   "show": [
+    [
+     "En verano se",
+     "W"
+    ],
+    [
+     "ESTIRA",
+     "C",
+     "slam"
+    ]
+   ],
+   "emoji": [
+    "☀️",
+    "🔥"
+   ],
+   "masc": "pensando",
+   "meme": null,
+   "sfx": "riser",
+   "vol": 0.4
+  },
+  {
+   "say": "Y como el sol calienta un solo lado, hasta se inclina un poco alejándose de él.",
+   "show": [
+    [
+     "Hasta se",
+     "W"
+    ],
+    [
+     "INCLINA",
+     "P",
+     "box"
+    ],
+    [
+     "lejos del sol",
+     "W"
+    ]
+   ],
+   "emoji": [
+    "↗️"
+   ],
+   "masc": null,
+   "meme": "cabra_juzgando",
+   "sfx": "huh_pregunta",
+   "vol": 0.6
+  },
+  {
+   "say": "Un dato… cada día.",
+   "show": [
+    [
+     "Un dato…",
+     "W"
+    ],
+    [
+     "CADA DÍA",
+     "Y",
+     "slam"
+    ]
+   ],
+   "emoji": [
+    "🧠"
+   ],
+   "masc": "risa",
+   "meme": null,
+   "sfx": "tada",
+   "vol": 0.45
+  }
+ ],
+ "caption": "La Torre Eiffel no mide lo mismo todo el año 🇫🇷 Con el calor su hierro se dilata y la torre se estira; en invierno se encoge. Y hasta se inclina un poco alejándose del sol. ¿Lo sabías? 👇 Síguenos para un dato curioso cada día.",
+ "tags": [
+  "datoscuriosos",
+  "sabiasque",
+  "ciencia",
+  "fisica",
+  "torreeiffel",
+  "aprendeentiktok"
+ ],
+ "yt_title": "La Torre Eiffel CRECE en verano 🇫🇷 #shorts",
+ "sources": "Sitio oficial Tour Eiffel; The Conversation"
+}

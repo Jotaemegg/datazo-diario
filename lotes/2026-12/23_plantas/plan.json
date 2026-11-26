@@ -1,0 +1,112 @@
+{
+ "n": 23,
+ "slug": "plantas",
+ "date": "2026-12-12",
+ "script": [
+  {
+   "say": "Las plantas hacen ruido cuando sufren.",
+   "show": [
+    [
+     "Las plantas hacen",
+     "W"
+    ],
+    [
+     "RUIDO",
+     "Y",
+     "box"
+    ],
+    [
+     "cuando sufren",
+     "W"
+    ]
+   ],
+   "emoji": [
+    "🌱",
+    "🔊"
+   ],
+   "masc": "shock",
+   "meme": null,
+   "sfx": "vine_boom",
+   "vol": 0.55
+  },
+  {
+   "say": "Un estudio grabó tomates y tabaco con sed: hacían decenas de clics por hora.",
+   "show": [
+    [
+     "Con sed:",
+     "W"
+    ],
+    [
+     "DECENAS DE CLICS",
+     "C",
+     "slam"
+    ],
+    [
+     "por hora",
+     "W"
+    ]
+   ],
+   "emoji": [
+    "🍅",
+    "💧"
+   ],
+   "masc": "pensando",
+   "meme": null,
+   "sfx": "pop",
+   "vol": 0.6
+  },
+  {
+   "say": "Son ultrasonidos: tú no los oyes, pero algunos animales probablemente sí.",
+   "show": [
+    [
+     "Ultrasonidos:",
+     "W"
+    ],
+    [
+     "TÚ NO LOS OYES",
+     "P",
+     "box"
+    ]
+   ],
+   "emoji": [
+    "🦇"
+   ],
+   "masc": null,
+   "meme": "hamster_curioso",
+   "sfx": "huh_pregunta",
+   "vol": 0.6
+  },
+  {
+   "say": "Un dato… cada día.",
+   "show": [
+    [
+     "Un dato…",
+     "W"
+    ],
+    [
+     "CADA DÍA",
+     "Y",
+     "slam"
+    ]
+   ],
+   "emoji": [
+    "🧠"
+   ],
+   "masc": "eureka",
+   "meme": null,
+   "sfx": "tada",
+   "vol": 0.45
+  }
+ ],
+ "caption": "Las plantas hacen ruido cuando sufren 🌱🔊 Investigadores de la Universidad de Tel Aviv grabaron tomates y tabaco con sed: emitían decenas de clics ultrasónicos por hora. ¿Lo sabías? 👇 Síguenos para un dato curioso cada día.",
+ "tags": [
+  "datoscuriosos",
+  "sabiasque",
+  "ciencia",
+  "plantas",
+  "naturaleza",
+  "aprendeentiktok"
+ ],
+ "yt_title": "Las plantas hacen RUIDO cuando sufren 🌱 #shorts",
+ "sources": "Khait et al., Cell (2023); Universidad de Tel Aviv"
+}

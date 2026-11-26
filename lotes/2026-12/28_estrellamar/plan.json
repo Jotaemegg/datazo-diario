@@ -1,0 +1,107 @@
+{
+ "n": 28,
+ "slug": "estrellamar",
+ "date": "2026-12-17",
+ "script": [
+  {
+   "say": "Las estrellas de mar no tienen cerebro.",
+   "show": [
+    [
+     "Las estrellas de mar",
+     "W"
+    ],
+    [
+     "NO TIENEN CEREBRO",
+     "Y",
+     "box"
+    ]
+   ],
+   "emoji": [
+    "⭐",
+    "🧠"
+   ],
+   "masc": "shock",
+   "meme": null,
+   "sfx": "vine_boom",
+   "vol": 0.55
+  },
+  {
+   "say": "En su lugar tienen una red de nervios repartida por todo el cuerpo.",
+   "show": [
+    [
+     "Una red de",
+     "W"
+    ],
+    [
+     "NERVIOS",
+     "C",
+     "slam"
+    ],
+    [
+     "por todo el cuerpo",
+     "W"
+    ]
+   ],
+   "emoji": [
+    "🕸️"
+   ],
+   "masc": "pensando",
+   "meme": null,
+   "sfx": "glitch",
+   "vol": 0.4
+  },
+  {
+   "say": "Y tampoco tienen sangre: usan agua de mar para moverse.",
+   "show": [
+    [
+     "Tampoco tienen",
+     "W"
+    ],
+    [
+     "SANGRE",
+     "P",
+     "box"
+    ]
+   ],
+   "emoji": [
+    "🌊"
+   ],
+   "masc": null,
+   "meme": "shock_gato",
+   "sfx": "gasp",
+   "vol": 0.55
+  },
+  {
+   "say": "Un dato… cada día.",
+   "show": [
+    [
+     "Un dato…",
+     "W"
+    ],
+    [
+     "CADA DÍA",
+     "Y",
+     "slam"
+    ]
+   ],
+   "emoji": [
+    "🧠"
+   ],
+   "masc": "risa",
+   "meme": null,
+   "sfx": "tada",
+   "vol": 0.45
+  }
+ ],
+ "caption": "Las estrellas de mar no tienen cerebro ⭐ Tienen una red de nervios por todo el cuerpo, y tampoco tienen sangre: usan agua de mar para moverse. ¿Lo sabías? 👇 Síguenos para un dato curioso cada día.",
+ "tags": [
+  "datoscuriosos",
+  "sabiasque",
+  "animales",
+  "oceano",
+  "estrelladamar",
+  "aprendeentiktok"
+ ],
+ "yt_title": "Las estrellas de mar NO tienen cerebro ⭐ #shorts",
+ "sources": "NOAA Ocean Service; Smithsonian Ocean"
+}

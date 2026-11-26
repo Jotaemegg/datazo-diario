@@ -1,0 +1,104 @@
+{
+ "n": 35,
+ "slug": "mariposas",
+ "date": "2026-12-24",
+ "script": [
+  {
+   "say": "Las mariposas saborean con las patas.",
+   "show": [
+    [
+     "Las mariposas saborean",
+     "W"
+    ],
+    [
+     "CON LAS PATAS",
+     "Y",
+     "box"
+    ]
+   ],
+   "emoji": [
+    "🦋",
+    "🦶"
+   ],
+   "masc": "shock",
+   "meme": null,
+   "sfx": "vine_boom",
+   "vol": 0.55
+  },
+  {
+   "say": "Tienen sensores de sabor en los pies.",
+   "show": [
+    [
+     "Sensores de sabor",
+     "W"
+    ],
+    [
+     "EN LOS PIES",
+     "C",
+     "slam"
+    ]
+   ],
+   "emoji": [
+    "👅"
+   ],
+   "masc": "risa",
+   "meme": null,
+   "sfx": "boing",
+   "vol": 0.5
+  },
+  {
+   "say": "Al pararse en una hoja, la prueban para saber si sirve para poner sus huevos.",
+   "show": [
+    [
+     "Prueban la hoja",
+     "W"
+    ],
+    [
+     "PARA SUS HUEVOS",
+     "P",
+     "box"
+    ]
+   ],
+   "emoji": [
+    "🍃",
+    "🥚"
+   ],
+   "masc": null,
+   "meme": "hamster_curioso",
+   "sfx": "huh_pregunta",
+   "vol": 0.6
+  },
+  {
+   "say": "Un dato… cada día.",
+   "show": [
+    [
+     "Un dato…",
+     "W"
+    ],
+    [
+     "CADA DÍA",
+     "Y",
+     "slam"
+    ]
+   ],
+   "emoji": [
+    "🧠"
+   ],
+   "masc": "feliz",
+   "meme": null,
+   "sfx": "tada",
+   "vol": 0.45
+  }
+ ],
+ "caption": "Las mariposas saborean con las patas 🦋 Tienen sensores de sabor en los pies, y al pararse en una hoja la prueban para saber si sirve para poner sus huevos. ¿Lo sabías? 👇 Síguenos para un dato curioso cada día.",
+ "tags": [
+  "datoscuriosos",
+  "sabiasque",
+  "animales",
+  "mariposas",
+  "insectos",
+  "aprendeentiktok"
+ ],
+ "yt_title": "Las mariposas saborean CON LAS PATAS 🦋 #shorts",
+ "sources": "Smithsonian; Natural History Museum (Londres)"
+}

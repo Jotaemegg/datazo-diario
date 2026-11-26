@@ -30,3 +30,8 @@
 | 10-dic | Plátanos | PENDIENTE | PENDIENTE |
 - YouTube sin verificar: máx. ~10 subidas/día ("Alcanzaste el límite diario de cargas").
 - TikTok: escribir hashtags primero (Enter en la sugerencia) y luego el texto con Ctrl+Home; si un tag no tiene sugerencia, Enter mete salto de línea.
+
+## Lote diciembre (2026-11-26)
+- Renderizados: 11-dic jirafas, 12-dic plantas, 13-dic Torre Eiffel, 14-dic ajolotes (sin programar aún).
+- Guiones listos sin voz (créditos ElevenLabs agotados; reset 10-dic 20:08 Lima): ADN, hormigas, estrellas de mar, gatos dulce, colibríes, tardígrados, Luna, avestruz, oso polar, mariposas, Marte, ornitorrinco → 15 al 26-dic.
+- Ojo: el emoji 🗼 es la Torre de Tokio; para Eiffel usar 🇫🇷.

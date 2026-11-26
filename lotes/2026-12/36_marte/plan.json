@@ -1,0 +1,103 @@
+{
+ "n": 36,
+ "slug": "marte",
+ "date": "2026-12-25",
+ "script": [
+  {
+   "say": "En Marte los atardeceres son azules.",
+   "show": [
+    [
+     "En Marte el atardecer es",
+     "W"
+    ],
+    [
+     "AZUL",
+     "C",
+     "box"
+    ]
+   ],
+   "emoji": [
+    "🔴",
+    "🌅"
+   ],
+   "masc": "shock",
+   "meme": null,
+   "sfx": "anime_wow",
+   "vol": 0.5
+  },
+  {
+   "say": "De día su cielo se ve rojizo por el polvo.",
+   "show": [
+    [
+     "De día:",
+     "W"
+    ],
+    [
+     "CIELO ROJIZO",
+     "P",
+     "slam"
+    ]
+   ],
+   "emoji": [
+    "🌫️"
+   ],
+   "masc": "pensando",
+   "meme": null,
+   "sfx": "riser",
+   "vol": 0.4
+  },
+  {
+   "say": "Pero al atardecer, ese mismo polvo deja pasar sobre todo la luz azul.",
+   "show": [
+    [
+     "Al atardecer,",
+     "W"
+    ],
+    [
+     "LUZ AZUL",
+     "C",
+     "box"
+    ]
+   ],
+   "emoji": [
+    "🔵"
+   ],
+   "masc": null,
+   "meme": "sorprendido_mono",
+   "sfx": "gasp",
+   "vol": 0.55
+  },
+  {
+   "say": "Un dato… cada día.",
+   "show": [
+    [
+     "Un dato…",
+     "W"
+    ],
+    [
+     "CADA DÍA",
+     "Y",
+     "slam"
+    ]
+   ],
+   "emoji": [
+    "🧠"
+   ],
+   "masc": "eureka",
+   "meme": null,
+   "sfx": "tada",
+   "vol": 0.45
+  }
+ ],
+ "caption": "En Marte los atardeceres son azules 🔴🌅 De día el polvo pinta el cielo de rojizo, pero al atardecer ese mismo polvo deja pasar sobre todo la luz azul. Lo fotografiaron los rovers de la NASA. ¿Lo sabías? 👇 Síguenos para un dato curioso cada día.",
+ "tags": [
+  "datoscuriosos",
+  "sabiasque",
+  "espacio",
+  "marte",
+  "nasa",
+  "aprendeentiktok"
+ ],
+ "yt_title": "En Marte el atardecer es AZUL 🔴 #shorts",
+ "sources": "NASA (Curiosity, Spirit)"
+}

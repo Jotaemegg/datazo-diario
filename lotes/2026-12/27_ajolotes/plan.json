@@ -1,0 +1,104 @@
+{
+ "n": 27,
+ "slug": "ajolotes",
+ "date": "2026-12-14",
+ "script": [
+  {
+   "say": "El ajolote puede regenerar partes de su cerebro.",
+   "show": [
+    [
+     "El ajolote regenera",
+     "W"
+    ],
+    [
+     "SU CEREBRO",
+     "Y",
+     "box"
+    ]
+   ],
+   "emoji": [
+    "🦎",
+    "🧠"
+   ],
+   "masc": "shock",
+   "meme": null,
+   "sfx": "anime_wow",
+   "vol": 0.5
+  },
+  {
+   "say": "Y también patas, la médula espinal y hasta partes del corazón.",
+   "show": [
+    [
+     "Patas, médula y",
+     "W"
+    ],
+    [
+     "CORAZÓN",
+     "P",
+     "slam"
+    ]
+   ],
+   "emoji": [
+    "❤️",
+    "🦵"
+   ],
+   "masc": "eureka",
+   "meme": null,
+   "sfx": "ding",
+   "vol": 0.55
+  },
+  {
+   "say": "Por eso los científicos lo estudian para entender la regeneración.",
+   "show": [
+    [
+     "Lo estudian",
+     "W"
+    ],
+    [
+     "CIENTÍFICOS",
+     "C",
+     "box"
+    ]
+   ],
+   "emoji": [
+    "🔬"
+   ],
+   "masc": null,
+   "meme": "pensando_mono",
+   "sfx": "huh_hombre",
+   "vol": 0.5
+  },
+  {
+   "say": "Un dato… cada día.",
+   "show": [
+    [
+     "Un dato…",
+     "W"
+    ],
+    [
+     "CADA DÍA",
+     "Y",
+     "slam"
+    ]
+   ],
+   "emoji": [
+    "🧠"
+   ],
+   "masc": "feliz",
+   "meme": null,
+   "sfx": "tada",
+   "vol": 0.45
+  }
+ ],
+ "caption": "El ajolote puede regenerar partes de su cerebro 🦎🧠 Y también patas, médula espinal y partes del corazón. Por eso la ciencia lo estudia. ¿Lo sabías? 👇 Síguenos para un dato curioso cada día.",
+ "tags": [
+  "datoscuriosos",
+  "sabiasque",
+  "animales",
+  "ajolote",
+  "ciencia",
+  "aprendeentiktok"
+ ],
+ "yt_title": "El ajolote REGENERA su cerebro 🦎 #shorts",
+ "sources": "Smithsonian Magazine; National Geographic"
+}
