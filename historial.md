@@ -10,3 +10,23 @@
 ## Metricool (uso del mes)
 - 2026-11: 9/20 usadas al 2026-11-18 (contador real de Metricool: 6 antes del pulpo + 3 del pulpo).
 - Desde el 2026-11-19 se publica a mano desde Chrome (TikTok Studio, Instagram web, YouTube Studio): ya no se usa Metricool.
+
+## Lote 27-nov → 10-dic (programado el 2026-11-26)
+| Fecha 19:00 | Tema | YouTube | TikTok |
+|---|---|---|---|
+| 27-nov | Venus | programado | programado |
+| 28-nov | Vacas | programado | programado |
+| 29-nov | Estómago | programado | programado |
+| 30-nov | Koalas | programado | programado |
+| 01-dic | Miel | programado | programado |
+| 02-dic | Tiburones | programado | programado |
+| 03-dic | Ballena azul | programado | programado |
+| 04-dic | Abejas | programado | programado |
+| 05-dic | Astronautas | programado | programado |
+| 06-dic | Cuervos | programado | PENDIENTE (fuera de los 10 días) |
+| 07-dic | Sonido espacio | PENDIENTE (límite diario YT) | PENDIENTE |
+| 08-dic | Rayo | PENDIENTE | PENDIENTE |
+| 09-dic | Delfines | PENDIENTE | PENDIENTE |
+| 10-dic | Plátanos | PENDIENTE | PENDIENTE |
+- YouTube sin verificar: máx. ~10 subidas/día ("Alcanzaste el límite diario de cargas").
+- TikTok: escribir hashtags primero (Enter en la sugerencia) y luego el texto con Ctrl+Home; si un tag no tiene sugerencia, Enter mete salto de línea.
