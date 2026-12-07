@@ -18,3 +18,18 @@ Revisado el 2026-11-19. Seguidores: TikTok 1, Instagram 0.
 Conclusión: la retención es igual en todos (la mayoría sale en el segundo 1). Los 3 primeros tuvieron el
 empujón de cuenta nueva; desde el 4.º TikTok no los empuja más allá de ~60 vistas. Cambio: videos de 15–20 s
 con el dato fuerte en la primera frase (RUNBOOK, 22-11). Instagram dado de baja el 22-11.
+
+## Experimento de horarios (17–26 dic 2026)
+Mismo video a la misma hora en YouTube y TikTok. Control: 19:00. Medir vistas a las 48 h.
+| Fecha | Día | Hora | Video |
+|---|---|---|---|
+| 17-dic | jue | 12:00 | estrellas de mar |
+| 18-dic | vie | 21:00 | gatos |
+| 19-dic | sáb | 15:00 | colibríes |
+| 20-dic | dom | 07:00 | tardígrados |
+| 21-dic | lun | 19:00 | Luna (control) |
+| 22-dic | mar | 07:00 | avestruz |
+| 23-dic | mié | 15:00 | oso polar |
+| 24-dic | jue | 12:00 | mariposas (Nochebuena) |
+| 25-dic | vie | 21:00 | Marte (Navidad) |
+| 26-dic | sáb | 19:00 | ornitorrinco (control) |
