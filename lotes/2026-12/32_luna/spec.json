@@ -1,0 +1,286 @@
+{
+ "tag": "DATO CURIOSO",
+ "voice": "voz.mp3",
+ "sfx": [
+  {
+   "name": "vine_boom",
+   "t": 0.55,
+   "vol": 0.55
+  },
+  {
+   "name": "reloj_tictac",
+   "t": 3.48,
+   "vol": 0.4
+  },
+  {
+   "name": "anime_wow",
+   "t": 8.49,
+   "vol": 0.5
+  },
+  {
+   "name": "tada",
+   "t": 12.02,
+   "vol": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "dur": 2.51,
+   "elements": [
+    {
+     "type": "words",
+     "y": 560,
+     "lines": [
+      [
+       [
+        "La",
+        84,
+        "W",
+        0.05
+       ],
+       [
+        "Luna",
+        84,
+        "W",
+        0.13
+       ],
+       [
+        "se",
+        84,
+        "W",
+        0.21
+       ]
+      ],
+      [
+       [
+        "ALEJA",
+        130,
+        "Y",
+        0.55,
+        "box"
+       ]
+      ],
+      [
+       [
+        "cada",
+        84,
+        "W",
+        1.05
+       ],
+       [
+        "año",
+        84,
+        "W",
+        1.13
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "emoji",
+     "char": "🌙",
+     "x": 340,
+     "y": 1030,
+     "size": 200,
+     "t": 0.25,
+     "anim": "float"
+    },
+    {
+     "type": "emoji",
+     "char": "🌍",
+     "x": 740,
+     "y": 1030,
+     "size": 200,
+     "t": 0.4,
+     "anim": "bounce"
+    },
+    {
+     "type": "mascota",
+     "tag": "shock",
+     "x": 540,
+     "y": 1420,
+     "size": 470,
+     "t": 0.55,
+     "anim": "shake"
+    }
+   ],
+   "punch": [
+    0.55
+   ],
+   "cover_until": 2.51
+  },
+  {
+   "dur": 4.45,
+   "elements": [
+    {
+     "type": "words",
+     "y": 560,
+     "lines": [
+      [
+       [
+        "Unos",
+        84,
+        "W",
+        0.05
+       ]
+      ],
+      [
+       [
+        "3,8 CM",
+        130,
+        "C",
+        0.97,
+        "slam"
+       ]
+      ],
+      [
+       [
+        "al",
+        84,
+        "W",
+        1.89
+       ],
+       [
+        "año",
+        84,
+        "W",
+        1.97
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "emoji",
+     "char": "💅",
+     "x": 540,
+     "y": 1030,
+     "size": 200,
+     "t": 0.25,
+     "anim": "bounce"
+    },
+    {
+     "type": "mascota",
+     "tag": "pensando",
+     "x": 540,
+     "y": 1420,
+     "size": 470,
+     "t": 0.6,
+     "anim": "bob"
+    }
+   ]
+  },
+  {
+   "dur": 4.75,
+   "elements": [
+    {
+     "type": "words",
+     "y": 560,
+     "lines": [
+      [
+       [
+        "Láser",
+        84,
+        "W",
+        0.05
+       ],
+       [
+        "+",
+        84,
+        "W",
+        0.13
+       ]
+      ],
+      [
+       [
+        "ESPEJOS DEL APOLO",
+        96,
+        "P",
+        1.53,
+        "box"
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "meme",
+     "tag": "buho_ojos",
+     "x": 540,
+     "y": 1180,
+     "size": 430,
+     "t": 1.53,
+     "rot": 4
+    },
+    {
+     "type": "emoji",
+     "char": "🔦",
+     "x": 540,
+     "y": 1450,
+     "size": 200,
+     "t": 0.25,
+     "anim": "pulse"
+    }
+   ],
+   "punch": [
+    1.53
+   ]
+  },
+  {
+   "dur": 1.91,
+   "elements": [
+    {
+     "type": "words",
+     "y": 560,
+     "lines": [
+      [
+       [
+        "Un",
+        84,
+        "W",
+        0.05
+       ],
+       [
+        "dato…",
+        84,
+        "W",
+        0.13
+       ]
+      ],
+      [
+       [
+        "CADA DÍA",
+        130,
+        "Y",
+        0.31,
+        "slam"
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "emoji",
+     "char": "🧠",
+     "x": 540,
+     "y": 1030,
+     "size": 200,
+     "t": 0.25,
+     "anim": "wiggle"
+    },
+    {
+     "type": "mascota",
+     "tag": "feliz",
+     "x": 540,
+     "y": 1420,
+     "size": 470,
+     "t": 0.31,
+     "anim": "bob"
+    },
+    {
+     "type": "confetti",
+     "x": 540,
+     "y": 700,
+     "t": 0.4
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,275 @@
+{
+ "tag": "DATO CURIOSO",
+ "voice": "voz.mp3",
+ "sfx": [
+  {
+   "name": "boom_dramatico",
+   "t": 0.97,
+   "vol": 0.55
+  },
+  {
+   "name": "pop",
+   "t": 3.96,
+   "vol": 0.6
+  },
+  {
+   "name": "gasp",
+   "t": 9.08,
+   "vol": 0.55
+  },
+  {
+   "name": "tada",
+   "t": 13.23,
+   "vol": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "dur": 3.03,
+   "elements": [
+    {
+     "type": "words",
+     "y": 560,
+     "lines": [
+      [
+       [
+        "Un",
+        84,
+        "W",
+        0.05
+       ],
+       [
+        "animal",
+        84,
+        "W",
+        0.13
+       ],
+       [
+        "sobrevivió",
+        84,
+        "W",
+        0.21
+       ]
+      ],
+      [
+       [
+        "AL ESPACIO",
+        112,
+        "Y",
+        0.97,
+        "box"
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "emoji",
+     "char": "🐻",
+     "x": 340,
+     "y": 1030,
+     "size": 200,
+     "t": 0.25,
+     "anim": "float"
+    },
+    {
+     "type": "emoji",
+     "char": "🚀",
+     "x": 740,
+     "y": 1030,
+     "size": 200,
+     "t": 0.4,
+     "anim": "bounce"
+    },
+    {
+     "type": "mascota",
+     "tag": "shock",
+     "x": 540,
+     "y": 1420,
+     "size": 470,
+     "t": 0.6,
+     "anim": "shake"
+    }
+   ],
+   "punch": [
+    0.97
+   ],
+   "cover_until": 3.03
+  },
+  {
+   "dur": 4.24,
+   "elements": [
+    {
+     "type": "words",
+     "y": 560,
+     "lines": [
+      [
+       [
+        "El",
+        84,
+        "W",
+        0.05
+       ]
+      ],
+      [
+       [
+        "OSO DE AGUA",
+        112,
+        "C",
+        0.93,
+        "slam"
+       ]
+      ],
+      [
+       [
+        "menos",
+        84,
+        "W",
+        1.8
+       ],
+       [
+        "de",
+        84,
+        "W",
+        1.88
+       ],
+       [
+        "1",
+        84,
+        "W",
+        1.96
+       ],
+       [
+        "mm",
+        84,
+        "W",
+        2.04
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "emoji",
+     "char": "🔬",
+     "x": 540,
+     "y": 1030,
+     "size": 200,
+     "t": 0.25,
+     "anim": "bounce"
+    },
+    {
+     "type": "mascota",
+     "tag": "pensando",
+     "x": 540,
+     "y": 1420,
+     "size": 470,
+     "t": 0.6,
+     "anim": "bob"
+    }
+   ]
+  },
+  {
+   "dur": 5.66,
+   "elements": [
+    {
+     "type": "words",
+     "y": 560,
+     "lines": [
+      [
+       [
+        "Volvieron",
+        84,
+        "W",
+        0.05
+       ]
+      ],
+      [
+       [
+        "VIVOS",
+        130,
+        "P",
+        1.82,
+        "box"
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "meme",
+     "tag": "shock_gato",
+     "x": 540,
+     "y": 1180,
+     "size": 430,
+     "t": 1.82,
+     "rot": 4
+    },
+    {
+     "type": "emoji",
+     "char": "🛰️",
+     "x": 540,
+     "y": 1450,
+     "size": 200,
+     "t": 0.25,
+     "anim": "pulse"
+    }
+   ]
+  },
+  {
+   "dur": 1.9,
+   "elements": [
+    {
+     "type": "words",
+     "y": 560,
+     "lines": [
+      [
+       [
+        "Un",
+        84,
+        "W",
+        0.05
+       ],
+       [
+        "dato…",
+        84,
+        "W",
+        0.13
+       ]
+      ],
+      [
+       [
+        "CADA DÍA",
+        130,
+        "Y",
+        0.31,
+        "slam"
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "emoji",
+     "char": "🧠",
+     "x": 540,
+     "y": 1030,
+     "size": 200,
+     "t": 0.25,
+     "anim": "wiggle"
+    },
+    {
+     "type": "mascota",
+     "tag": "eureka",
+     "x": 540,
+     "y": 1420,
+     "size": 470,
+     "t": 0.31,
+     "anim": "bob"
+    },
+    {
+     "type": "confetti",
+     "x": 540,
+     "y": 700,
+     "t": 0.4
+    }
+   ]
+  }
+ ]
+}

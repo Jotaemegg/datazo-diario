@@ -1,0 +1,272 @@
+{
+ "tag": "DATO CURIOSO",
+ "voice": "voz.mp3",
+ "sfx": [
+  {
+   "name": "glitch",
+   "t": 0.61,
+   "vol": 0.45
+  },
+  {
+   "name": "ding",
+   "t": 3.74,
+   "vol": 0.55
+  },
+  {
+   "name": "huh_hombre",
+   "t": 7.52,
+   "vol": 0.5
+  },
+  {
+   "name": "tada",
+   "t": 11.57,
+   "vol": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "dur": 2.79,
+   "elements": [
+    {
+     "type": "words",
+     "y": 560,
+     "lines": [
+      [
+       [
+        "El",
+        84,
+        "W",
+        0.05
+       ],
+       [
+        "ornitorrinco",
+        84,
+        "W",
+        0.13
+       ]
+      ],
+      [
+       [
+        "BRILLA",
+        130,
+        "Y",
+        0.61,
+        "box"
+       ]
+      ],
+      [
+       [
+        "con",
+        84,
+        "W",
+        1.17
+       ],
+       [
+        "luz",
+        84,
+        "W",
+        1.25
+       ],
+       [
+        "UV",
+        84,
+        "W",
+        1.33
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "emoji",
+     "char": "🦆",
+     "x": 340,
+     "y": 1030,
+     "size": 200,
+     "t": 0.25,
+     "anim": "float"
+    },
+    {
+     "type": "emoji",
+     "char": "💡",
+     "x": 740,
+     "y": 1030,
+     "size": 200,
+     "t": 0.4,
+     "anim": "bounce"
+    },
+    {
+     "type": "mascota",
+     "tag": "shock",
+     "x": 540,
+     "y": 1420,
+     "size": 470,
+     "t": 0.6,
+     "anim": "shake"
+    }
+   ],
+   "cover_until": 2.79
+  },
+  {
+   "dur": 2.96,
+   "elements": [
+    {
+     "type": "words",
+     "y": 560,
+     "lines": [
+      [
+       [
+        "Se",
+        84,
+        "W",
+        0.05
+       ],
+       [
+        "ve",
+        84,
+        "W",
+        0.13
+       ]
+      ],
+      [
+       [
+        "VERDE AZULADO",
+        96,
+        "C",
+        0.95,
+        "slam"
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "emoji",
+     "char": "💚",
+     "x": 540,
+     "y": 1030,
+     "size": 200,
+     "t": 0.25,
+     "anim": "bounce"
+    },
+    {
+     "type": "mascota",
+     "tag": "eureka",
+     "x": 540,
+     "y": 1420,
+     "size": 470,
+     "t": 0.6,
+     "anim": "bob"
+    }
+   ]
+  },
+  {
+   "dur": 5.5,
+   "elements": [
+    {
+     "type": "words",
+     "y": 560,
+     "lines": [
+      [
+       [
+        "Descubierto",
+        84,
+        "W",
+        0.05
+       ],
+       [
+        "en",
+        84,
+        "W",
+        0.13
+       ]
+      ],
+      [
+       [
+        "2020",
+        130,
+        "P",
+        1.77,
+        "box"
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "meme",
+     "tag": "pensando_mono",
+     "x": 540,
+     "y": 1180,
+     "size": 430,
+     "t": 1.77,
+     "rot": 4
+    },
+    {
+     "type": "emoji",
+     "char": "🏛️",
+     "x": 540,
+     "y": 1450,
+     "size": 200,
+     "t": 0.25,
+     "anim": "pulse"
+    }
+   ]
+  },
+  {
+   "dur": 1.96,
+   "elements": [
+    {
+     "type": "words",
+     "y": 560,
+     "lines": [
+      [
+       [
+        "Un",
+        84,
+        "W",
+        0.05
+       ],
+       [
+        "dato…",
+        84,
+        "W",
+        0.13
+       ]
+      ],
+      [
+       [
+        "CADA DÍA",
+        130,
+        "Y",
+        0.33,
+        "slam"
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "emoji",
+     "char": "🧠",
+     "x": 540,
+     "y": 1030,
+     "size": 200,
+     "t": 0.25,
+     "anim": "wiggle"
+    },
+    {
+     "type": "mascota",
+     "tag": "risa",
+     "x": 540,
+     "y": 1420,
+     "size": 470,
+     "t": 0.33,
+     "anim": "bob"
+    },
+    {
+     "type": "confetti",
+     "x": 540,
+     "y": 700,
+     "t": 0.4
+    }
+   ]
+  }
+ ]
+}

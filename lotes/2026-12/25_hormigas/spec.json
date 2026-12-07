@@ -1,0 +1,261 @@
+{
+ "tag": "DATO CURIOSO",
+ "voice": "voz.mp3",
+ "sfx": [
+  {
+   "name": "vine_boom",
+   "t": 0.71,
+   "vol": 0.55
+  },
+  {
+   "name": "huh_gato",
+   "t": 3.65,
+   "vol": 0.7
+  },
+  {
+   "name": "silbato_slide",
+   "t": 8.31,
+   "vol": 0.5
+  },
+  {
+   "name": "tada",
+   "t": 12.11,
+   "vol": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "dur": 2.23,
+   "elements": [
+    {
+     "type": "words",
+     "y": 560,
+     "lines": [
+      [
+       [
+        "Las",
+        84,
+        "W",
+        0.05
+       ],
+       [
+        "hormigas",
+        84,
+        "W",
+        0.13
+       ]
+      ],
+      [
+       [
+        "NO TIENEN PULMONES",
+        96,
+        "Y",
+        0.71,
+        "box"
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "emoji",
+     "char": "🐜",
+     "x": 340,
+     "y": 1030,
+     "size": 200,
+     "t": 0.25,
+     "anim": "float"
+    },
+    {
+     "type": "emoji",
+     "char": "🫁",
+     "x": 740,
+     "y": 1030,
+     "size": 200,
+     "t": 0.4,
+     "anim": "bounce"
+    },
+    {
+     "type": "mascota",
+     "tag": "shock",
+     "x": 540,
+     "y": 1420,
+     "size": 470,
+     "t": 0.6,
+     "anim": "shake"
+    }
+   ],
+   "punch": [
+    0.71
+   ],
+   "cover_until": 2.23
+  },
+  {
+   "dur": 4.4,
+   "elements": [
+    {
+     "type": "words",
+     "y": 560,
+     "lines": [
+      [
+       [
+        "Respiran",
+        84,
+        "W",
+        0.05
+       ],
+       [
+        "por",
+        84,
+        "W",
+        0.13
+       ]
+      ],
+      [
+       [
+        "AGUJERITOS",
+        112,
+        "C",
+        1.42,
+        "slam"
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "emoji",
+     "char": "🕳️",
+     "x": 540,
+     "y": 1030,
+     "size": 200,
+     "t": 0.25,
+     "anim": "bounce"
+    },
+    {
+     "type": "mascota",
+     "tag": "sospecha",
+     "x": 540,
+     "y": 1420,
+     "size": 470,
+     "t": 0.6,
+     "anim": "bob"
+    }
+   ]
+  },
+  {
+   "dur": 5.17,
+   "elements": [
+    {
+     "type": "words",
+     "y": 560,
+     "lines": [
+      [
+       [
+        "Tubos",
+        84,
+        "W",
+        0.05
+       ],
+       [
+        "que",
+        84,
+        "W",
+        0.13
+       ],
+       [
+        "llevan",
+        84,
+        "W",
+        0.21
+       ]
+      ],
+      [
+       [
+        "AIRE DIRECTO",
+        112,
+        "P",
+        1.67,
+        "box"
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "meme",
+     "tag": "hamster_sorprendido",
+     "x": 540,
+     "y": 1180,
+     "size": 430,
+     "t": 1.67,
+     "rot": 4
+    },
+    {
+     "type": "emoji",
+     "char": "💨",
+     "x": 540,
+     "y": 1450,
+     "size": 200,
+     "t": 0.25,
+     "anim": "pulse"
+    }
+   ]
+  },
+  {
+   "dur": 1.9,
+   "elements": [
+    {
+     "type": "words",
+     "y": 560,
+     "lines": [
+      [
+       [
+        "Un",
+        84,
+        "W",
+        0.05
+       ],
+       [
+        "dato…",
+        84,
+        "W",
+        0.13
+       ]
+      ],
+      [
+       [
+        "CADA DÍA",
+        130,
+        "Y",
+        0.31,
+        "slam"
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "emoji",
+     "char": "🧠",
+     "x": 540,
+     "y": 1030,
+     "size": 200,
+     "t": 0.25,
+     "anim": "wiggle"
+    },
+    {
+     "type": "mascota",
+     "tag": "eureka",
+     "x": 540,
+     "y": 1420,
+     "size": 470,
+     "t": 0.31,
+     "anim": "bob"
+    },
+    {
+     "type": "confetti",
+     "x": 540,
+     "y": 700,
+     "t": 0.4
+    }
+   ]
+  }
+ ]
+}

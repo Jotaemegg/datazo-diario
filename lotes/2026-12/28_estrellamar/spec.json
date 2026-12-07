@@ -1,0 +1,299 @@
+{
+ "tag": "DATO CURIOSO",
+ "voice": "voz.mp3",
+ "sfx": [
+  {
+   "name": "vine_boom",
+   "t": 0.79,
+   "vol": 0.55
+  },
+  {
+   "name": "glitch",
+   "t": 3.34,
+   "vol": 0.4
+  },
+  {
+   "name": "gasp",
+   "t": 7.91,
+   "vol": 0.55
+  },
+  {
+   "name": "tada",
+   "t": 11.29,
+   "vol": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "dur": 2.47,
+   "elements": [
+    {
+     "type": "words",
+     "y": 560,
+     "lines": [
+      [
+       [
+        "Las",
+        84,
+        "W",
+        0.05
+       ],
+       [
+        "estrellas",
+        84,
+        "W",
+        0.13
+       ],
+       [
+        "de",
+        84,
+        "W",
+        0.21
+       ],
+       [
+        "mar",
+        84,
+        "W",
+        0.29
+       ]
+      ],
+      [
+       [
+        "NO TIENEN CEREBRO",
+        96,
+        "Y",
+        0.79,
+        "box"
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "emoji",
+     "char": "⭐",
+     "x": 340,
+     "y": 1030,
+     "size": 200,
+     "t": 0.25,
+     "anim": "float"
+    },
+    {
+     "type": "emoji",
+     "char": "🧠",
+     "x": 740,
+     "y": 1030,
+     "size": 200,
+     "t": 0.4,
+     "anim": "bounce"
+    },
+    {
+     "type": "mascota",
+     "tag": "shock",
+     "x": 540,
+     "y": 1420,
+     "size": 470,
+     "t": 0.6,
+     "anim": "shake"
+    }
+   ],
+   "punch": [
+    0.79
+   ],
+   "cover_until": 2.47
+  },
+  {
+   "dur": 3.98,
+   "elements": [
+    {
+     "type": "words",
+     "y": 560,
+     "lines": [
+      [
+       [
+        "Una",
+        84,
+        "W",
+        0.05
+       ],
+       [
+        "red",
+        84,
+        "W",
+        0.13
+       ],
+       [
+        "de",
+        84,
+        "W",
+        0.21
+       ]
+      ],
+      [
+       [
+        "NERVIOS",
+        130,
+        "C",
+        0.87,
+        "slam"
+       ]
+      ],
+      [
+       [
+        "por",
+        84,
+        "W",
+        1.69
+       ],
+       [
+        "todo",
+        84,
+        "W",
+        1.77
+       ],
+       [
+        "el",
+        84,
+        "W",
+        1.85
+       ],
+       [
+        "cuerpo",
+        84,
+        "W",
+        1.93
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "emoji",
+     "char": "🕸️",
+     "x": 540,
+     "y": 1030,
+     "size": 200,
+     "t": 0.25,
+     "anim": "bounce"
+    },
+    {
+     "type": "mascota",
+     "tag": "pensando",
+     "x": 540,
+     "y": 1420,
+     "size": 470,
+     "t": 0.6,
+     "anim": "bob"
+    }
+   ]
+  },
+  {
+   "dur": 4.54,
+   "elements": [
+    {
+     "type": "words",
+     "y": 560,
+     "lines": [
+      [
+       [
+        "Tampoco",
+        84,
+        "W",
+        0.05
+       ],
+       [
+        "tienen",
+        84,
+        "W",
+        0.13
+       ]
+      ],
+      [
+       [
+        "SANGRE",
+        130,
+        "P",
+        1.46,
+        "box"
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "meme",
+     "tag": "shock_gato",
+     "x": 540,
+     "y": 1180,
+     "size": 430,
+     "t": 1.46,
+     "rot": 4
+    },
+    {
+     "type": "emoji",
+     "char": "🌊",
+     "x": 540,
+     "y": 1450,
+     "size": 200,
+     "t": 0.25,
+     "anim": "pulse"
+    }
+   ]
+  },
+  {
+   "dur": 1.88,
+   "elements": [
+    {
+     "type": "words",
+     "y": 560,
+     "lines": [
+      [
+       [
+        "Un",
+        84,
+        "W",
+        0.05
+       ],
+       [
+        "dato…",
+        84,
+        "W",
+        0.13
+       ]
+      ],
+      [
+       [
+        "CADA DÍA",
+        130,
+        "Y",
+        0.3,
+        "slam"
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "emoji",
+     "char": "🧠",
+     "x": 540,
+     "y": 1030,
+     "size": 200,
+     "t": 0.25,
+     "anim": "wiggle"
+    },
+    {
+     "type": "mascota",
+     "tag": "risa",
+     "x": 540,
+     "y": 1420,
+     "size": 470,
+     "t": 0.3,
+     "anim": "bob"
+    },
+    {
+     "type": "confetti",
+     "x": 540,
+     "y": 700,
+     "t": 0.4
+    }
+   ]
+  }
+ ]
+}
