@@ -35,3 +35,9 @@
 - Renderizados: 11-dic jirafas, 12-dic plantas, 13-dic Torre Eiffel, 14-dic ajolotes (sin programar aún).
 - Guiones listos sin voz (créditos ElevenLabs agotados; reset 10-dic 20:08 Lima): ADN, hormigas, estrellas de mar, gatos dulce, colibríes, tardígrados, Luna, avestruz, oso polar, mariposas, Marte, ornitorrinco → 15 al 26-dic.
 - Ojo: el emoji 🗼 es la Torre de Tokio; para Eiffel usar 🇫🇷.
+
+## Programación 2026-12-07
+- YouTube y TikTok programados del 7 al 16-dic (19:00 Lima): sonido, rayo, delfines, plátanos, jirafas, plantas, Torre Eiffel, ajolotes, ADN, hormigas.
+- PENDIENTE 17–26-dic (estrella de mar, gatos, colibríes, tardígrados, Luna, avestruz, oso polar, mariposas, Marte, ornitorrinco): YouTube desde el 8-dic (límite ~10 subidas/día); TikTok desde el 16-dic 19:00 (ventana de 10 días).
+- TikTok: esperar 5 s antes de Enter en cada hashtag; #animales no aparece en sugerencias → usar #naturaleza/#curiosidades. Si un tag falla, insertarlo desde los chips de "Historial".
+- YouTube: tras "Programar", esperar a que termine la carga antes de navegar ("Mantén abierta esta pestaña").
