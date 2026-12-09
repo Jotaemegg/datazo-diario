@@ -41,3 +41,8 @@
 - PENDIENTE 17–26-dic (estrella de mar, gatos, colibríes, tardígrados, Luna, avestruz, oso polar, mariposas, Marte, ornitorrinco): YouTube desde el 8-dic (límite ~10 subidas/día); TikTok desde el 16-dic 19:00 (ventana de 10 días).
 - TikTok: esperar 5 s antes de Enter en cada hashtag; #animales no aparece en sugerencias → usar #naturaleza/#curiosidades. Si un tag falla, insertarlo desde los chips de "Historial".
 - YouTube: tras "Programar", esperar a que termine la carga antes de navegar ("Mantén abierta esta pestaña").
+
+## Programación 2026-12-08 (experimento de horarios)
+- YouTube 17–26-dic programado y verificado: estrella de mar 17 12:00, gatos 18 21:00, colibríes 19 15:00, tardígrados 20 07:00, Luna 21 19:00, avestruz 22 07:00, oso polar 23 15:00, mariposas 24 12:00, Marte 25 21:00, ornitorrinco 26 19:00.
+- PENDIENTE TikTok: mismos videos y horas, a partir del 16-dic 19:00 (cambiar #animales por #naturaleza/#curiosidades).
+- Decisión: desde el 27-dic guiones "con manzanitas" (gancho → "Imagina que…" → por qué simple → remate) y A/B de estilo nuevo vs. actual por ~2 semanas.
